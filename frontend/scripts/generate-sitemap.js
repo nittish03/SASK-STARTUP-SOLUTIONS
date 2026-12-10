@@ -25,6 +25,7 @@ const CORE_ROUTES = [
   "/faq",
   "/blogs",
   "/sitemap",
+  "/digital-growth-partner",
 ];
 
 async function run() {

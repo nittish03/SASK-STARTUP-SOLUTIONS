@@ -455,7 +455,7 @@ export const SERVICE_LANDING_PAGES = {
       "business-registration-saskatchewan",
       "bookkeeping-saskatoon"
     ]
-  }
+  },
   "starting-a-business-saskatoon": {
     slug: "starting-a-business-saskatoon",
     shortTitle: "Starting a Business in Saskatoon",
