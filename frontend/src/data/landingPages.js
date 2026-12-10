@@ -5,23 +5,23 @@ export const SERVICE_LANDING_PAGES = {
     shortTitle: "Incorporate a Business in Saskatoon",
     badge: "ISC Incorporation Administration",
     h1: "Business Incorporation Services in Saskatoon & Saskatchewan",
-    seoTitle: "Incorporate a Business in Saskatoon & Saskatchewan | ISC Filing | Vici",
+    seoTitle: "Incorporate in Saskatchewan | Saskatoon Business Incorporation & ISC Fees | Vici",
     seoDescription:
-      "Incorporate a business in Saskatoon under Saskatchewan SBCA 2021. Transparent ISC statutory fees ($255 numbered / $305 named), Form 1-3 preparation, CRA BN9 setup, and minute books.",
+      "Incorporate in Saskatchewan under SBCA 2021 with local Saskatoon support. Exact ISC fees ($255 numbered / $305 named, $50 name reservation, $60 annual return), no NUANS required, Form 1-3 & CRA BN9 setup.",
     quickAnswerQuestion: "How much does it cost to incorporate in Saskatchewan and what is required?",
     quickAnswer:
-      "Under The Business Corporations Act, 2021 (SBCA 2021), provincial statutory fees paid to Information Services Corporation (ISC) are $255 CAD for a numbered corporation or $305 CAD ($50 name reservation + $255 Articles of Incorporation) for a named Saskatchewan corporation. Required documents include Form 1 (Articles of Incorporation), Form 2 (Registered Office Address), Form 3 (Notice of Directors), and an ongoing Beneficial Ownership / ISC Register.",
+      "Under The Business Corporations Act, 2021 (SBCA 2021), provincial statutory fees paid to Information Services Corporation (ISC) are $255 CAD for a numbered corporation or $305 CAD ($50 name reservation + $255 Articles of Incorporation) for a named Saskatchewan corporation, with a $60 on-time ISC Annual Return. No federal NUANS report is required in Saskatchewan. You need a physical Saskatchewan Registered Office (Form 2), Form 1 (Articles), Form 3 (Notice of Directors — zero Canadian-resident directors required under SBCA 2021), and an ongoing Beneficial Ownership / ISC Register.",
     introParagraphs: [
-      "Deciding to incorporate a business in Saskatoon moves your venture from personal sole proprietorship exposure to a separate legal entity governed by Saskatchewan's The Business Corporations Act, 2021 (SBCA 2021). Whether you are launching an incorporated trade company, consulting practice, or tech startup, clean setup prevents expensive legal cleanup later.",
-      "Vici SaskStartupSolutions provides structured incorporation administration led by Patrick Vachon at 539 Avenue I N, Saskatoon. We coordinate ISC name reservations, Form 1-3 corporate filings, organizational minute books, Beneficial Ownership register templates, CRA Business Number (BN9) & program account activation, and Saskatchewan PST registration."
+      "Deciding to incorporate in Saskatchewan moves your venture from personal sole proprietorship exposure to a separate legal entity governed by The Business Corporations Act, 2021 (SBCA 2021). Whether you are launching an incorporated trade company, consulting practice, or tech startup in Saskatoon, clean setup prevents expensive administrative cleanup later.",
+      "Vici SaskStartupSolutions provides structured business incorporation administration in Saskatchewan, led by Patrick Vachon at 539 Avenue I N, Saskatoon. We coordinate ISC name reservations (no NUANS required), Form 1-3 corporate filings, organizational minute books, Beneficial Ownership register templates, CRA Business Number (BN9) & program account activation, and Saskatchewan PST registration."
     ],
     comparisonTitle: "2026 Saskatchewan Incorporation & Registration Statutory Fees (ISC)",
-    comparisonHeaders: ["Filing Option", "Statutory ISC Fee", "What Is Included", "Ongoing Renewal / Return"],
+    comparisonHeaders: ["Filing Option", "Statutory ISC Fee", "Named vs. Numbered & Key Rules", "Ongoing Renewal / Return"],
     comparisonRows: [
-      ["Named Provincial Corporation", "$305 CAD ($50 name + $255 Form 1)", "90-day ISC name reservation + Articles, Registered Office & Director filings", "Annual Return with ISC ($60 on time) + Annual T2 Return"],
-      ["Numbered Saskatchewan Corporation", "$255 CAD (Form 1 only)", "Assigned numbered name (e.g., 102XXXXXX Saskatchewan Ltd.) without name search delay", "Annual Return with ISC ($60 on time) + Annual T2 Return"],
-      ["Sole Proprietorship / Partnership", "$115 CAD ($50 name + $65 reg.)", "Registered Saskatchewan business name without limited liability protection", "Name renewal every 3 years ($60) + T2125 on personal T1"],
-      ["Federal Incorporation (CBCA) Extra-Provincial", "$200 federal + $255 SK extra-provincial", "Canada-wide name protection plus mandatory Saskatchewan registration with ISC", "Both Federal & ISC annual returns required each year"]
+      ["Named Provincial Corporation", "$305 CAD ($50 name reservation + $255 Form 1)", "90-day ISC name reservation (no NUANS required) + Articles, SK Registered Office (Form 2) & zero director residency (Form 3)", "Annual Return with ISC ($60 on time) + Annual T2 Return"],
+      ["Numbered Saskatchewan Corporation", "$255 CAD (Form 1 only)", "Assigned numbered name (e.g., 102XXXXXX Saskatchewan Ltd.) with no $50 name reservation; ideal for holding companies or separate trade names", "Annual Return with ISC ($60 on time) + Annual T2 Return"],
+      ["Sole Proprietorship / Partnership", "~$110–$130 CAD (~$50–$60 name search + ~$57–$70 reg.)", "Registered Saskatchewan trade name without limited liability protection ($0 if using exact personal legal name only)", "Name renewal every 3 years (~$60) + T2125 on personal T1"],
+      ["Federal Incorporation (CBCA) Extra-Provincial", "$200 federal + $255 SK extra-provincial", "Canada-wide name protection (NUANS required federally) plus mandatory Saskatchewan registration with ISC", "Both Federal & ISC annual returns required each year"]
     ],
     stepsTitle: "Step-by-Step Saskatchewan Incorporation Administration Workflow",
     steps: [
@@ -44,26 +44,39 @@ export const SERVICE_LANDING_PAGES = {
     ],
     highlightsTitle: "Important 2026 Regulatory Notes for Saskatchewan Founders",
     highlights: [
-      "No Guaranteed Turnaround Promises: Electronic filings are governed by ISC examiner queues. Standard name reviews and Articles typically clear within a few business days once documentation is complete, rather than guaranteed instant approvals.",
-      "Zero Residency Barrier Under SBCA 2021: Saskatchewan removed the 25% Canadian-resident director rule under SBCA 2021, allowing permanent residents, work permit holders, and non-resident founders to incorporate provincially.",
-      "Transparent Scope Boundary: Vici SaskStartupSolutions is an administrative and bookkeeping practice, not a law firm or CPA public accounting firm. When custom Section 85 rollovers or unanimous shareholder agreements require legal counsel or CPA sign-off, we coordinate directly alongside your chosen lawyer or CPA."
+      "No NUANS Report Required in Saskatchewan: Unlike federal or Ontario/Alberta incorporations, Saskatchewan does not require a separate NUANS report. Name screening and 90-day name reservations ($50 ISC fee) are handled directly through ISC.",
+      "Registered Office & Zero Director Residency (SBCA 2021): Every Saskatchewan corporation must maintain a physical Saskatchewan Registered Office address (Form 2), and SBCA 2021 requires zero Canadian-resident directors—allowing permanent residents, work permit holders, and non-resident founders to incorporate provincially.",
+      "No Guaranteed Turnaround Promises: Electronic filings are governed by ISC examiner queues. We never promise guaranteed incorporation timelines, focusing instead on accurate Form 1–3 preparation to avoid examiner rejections.",
+      "Transparent Scope Boundary: Vici SaskStartupSolutions (Patrick Vachon, 539 Avenue I N, Saskatoon) is an administrative and bookkeeping practice—not a law firm and not a CPA firm. When custom Section 85 rollovers or unanimous shareholder agreements require legal counsel or CPA sign-off, we coordinate directly alongside your chosen lawyer or CPA."
     ],
     faqs: [
       {
         q: "How much does it cost to incorporate in Saskatchewan in 2026?",
-        a: "Statutory government fees paid to ISC are $255 CAD for a numbered Saskatchewan corporation or $305 CAD ($50 name reservation + $255 Articles of Incorporation) for a named provincial corporation. Administrative coordination fees from Vici SaskStartupSolutions are quoted upfront as a flat fee during your free consultation."
+        a: "Statutory government fees paid to ISC are $255 CAD for a numbered Saskatchewan corporation or $305 CAD ($50 name reservation + $255 Articles of Incorporation) for a named provincial corporation, plus $60 for an on-time ISC Annual Return. Administrative coordination fees from Vici SaskStartupSolutions are quoted upfront as a flat fee during your free consultation."
+      },
+      {
+        q: "Do I need a NUANS report to incorporate in Saskatchewan?",
+        a: "No. Saskatchewan does not require a NUANS report for provincial incorporations. All name searches and 90-day name reservations ($50 statutory fee) are processed directly through Information Services Corporation (ISC)."
+      },
+      {
+        q: "Should I choose a named or numbered corporation in Saskatchewan?",
+        a: "A numbered corporation ($255 ISC fee) skips the $50 name reservation and is ideal for holding companies or businesses that plan to register a separate operating trade name. A named corporation ($305 ISC fee total) gives you a distinct legal name (e.g., Prairie Builds Ltd.) for branding, contracts, and corporate banking."
+      },
+      {
+        q: "What is a Registered Office in Saskatchewan and do I need Canadian resident directors?",
+        a: "Under SBCA 2021, your corporation must maintain a physical Registered Office address in Saskatchewan (Form 2; PO boxes alone cannot receive legal service), which appears on the public ISC profile. Saskatchewan removed the Canadian-resident director requirement under SBCA 2021, so zero Canadian-resident directors are required."
       },
       {
         q: "Can I use Ownr to incorporate a provincial Saskatchewan corporation?",
         a: "No. Popular national automated platforms such as Ownr primarily serve federal corporations and select provinces (Ontario, BC, Alberta) and do not file provincial Saskatchewan incorporations directly under SBCA 2021. Working with a local Saskatoon administrator ensures proper Form 1-3, ISC Register, and Saskatchewan SETS setup."
       },
       {
-        q: "Do I need Canadian resident directors to incorporate in Saskatchewan?",
-        a: "No. Under The Business Corporations Act, 2021 (SBCA 2021), Saskatchewan provincial corporations do not require any Canadian-resident directors."
-      },
-      {
         q: "What documents do I need to open a corporate bank account in Saskatoon?",
         a: "Chartered banks and Saskatchewan credit unions require your ISC Certificate & Articles of Incorporation, current Certificate of Status/Profile, Director Banking Resolution, two pieces of government ID for signing officers, and SBCA Beneficial Ownership / 25%+ equity disclosures."
+      },
+      {
+        q: "Is Vici SaskStartupSolutions a law firm or CPA firm, and how long does incorporation take?",
+        a: "Vici SaskStartupSolutions (led by Patrick Vachon at 539 Avenue I N, Saskatoon) is an independent incorporation administration and bookkeeping practice—not a law firm and not a CPA firm. We do not promise guaranteed incorporation turnaround timelines, as approval speed depends on ISC examiner queues once your Form 1–3 filings are submitted."
       }
     ],
     relatedBlogSlugs: [
@@ -84,21 +97,22 @@ export const SERVICE_LANDING_PAGES = {
     shortTitle: "Saskatchewan Business Registration",
     badge: "Sole Proprietorships, Partnerships & Licences",
     h1: "Business Registration in Saskatchewan: Trade Names, Licences & CRA Setup",
-    seoTitle: "Register a Business in Saskatchewan | Trade Names, CRA & Saskatoon Licence | Vici",
+    seoTitle: "Register a Business Name in Saskatchewan | ISC Fees, Licences & CRA | Vici",
     seoDescription:
-      "How to register a business name in Saskatchewan with ISC ($115 total fee), obtain a City of Saskatoon Business Licence ($135 new), activate CRA BN9/GST, and register for 6% SK PST.",
+      "Register a business name in Saskatchewan with ISC (~$110–$130 gov total: ~$50–$60 name search + ~$57–$70 registration), $0 legal-name sole prop rule, City of Saskatoon business licence, CRA BN9 & 6% SK PST.",
     quickAnswerQuestion: "How do you register a business name in Saskatchewan and what does it cost?",
     quickAnswer:
-      "Registering a sole proprietorship or partnership trade name with Saskatchewan ISC costs $115 CAD in statutory government fees ($50 for name reservation plus $65 for registration) and remains active for 3 years ($60 renewal). After ISC registration, Saskatoon founders typically need a City of Saskatoon Business Licence ($135 new), Saskatchewan PST registration via SETS if selling taxable goods/services, and a CRA Business Number.",
+      "Registering a sole proprietorship or partnership trade name with Saskatchewan ISC costs ~$110–$130 CAD in statutory government fees (~$50–$60 for name search/reservation plus ~$57–$70 for registration, typically $115 CAD) and remains active for 3 years (~$60 renewal). Under Saskatchewan's $0 legal-name sole proprietorship rule, operating strictly under your own exact legal first and last name with zero added words requires $0 ISC name registration. Provincial ISC registration is separate from a City of Saskatoon municipal business licence ($135 new / $95 annual renewal), CRA Business Number, and Saskatchewan PST registration via SETS.",
     introParagraphs: [
-      "Launching as a sole proprietor or partnership is often the fastest way to validate a service, trade, or freelance practice in Saskatchewan. Unless you operate strictly under your own exact legal first and last name with zero added words, provincial law requires registering your business name with Information Services Corporation (ISC).",
-      "Beyond ISC name registration, new founders must coordinate municipal licensing, federal CRA tax accounts, and Saskatchewan's zero-exemption PST rules. We handle the complete administrative sequence so nothing is missed."
+      "Launching as a sole proprietor or partnership is often the fastest way to validate a service, trade, or freelance practice in Saskatchewan. Under the $0 legal-name sole proprietorship rule, you only pay $0 to ISC if you operate strictly under your own exact legal first and last name with zero added words; any trade name (e.g., 'Prairie Plumbing' or 'Jane Doe Consulting') must be registered with Information Services Corporation (ISC).",
+      "Beyond provincial ISC name registration, new founders must distinguish municipal licensing (such as the City of Saskatoon Business Licence) from provincial registry filings, set up federal CRA tax accounts, and comply with Saskatchewan's zero-exemption PST rules. Led by Patrick Vachon at 539 Avenue I N, Saskatoon, Vici SaskStartupSolutions handles the complete administrative sequence so nothing is missed."
     ],
     comparisonTitle: "Saskatchewan Startup Registration & Licensing Fee Breakdown (2026)",
     comparisonHeaders: ["Registration Item", "Governing Body", "2026 Fee / Threshold", "Notes for Founders"],
     comparisonRows: [
-      ["Name Reservation + Registration", "ISC Corporate Registry", "$115 CAD ($50 + $65)", "Required before operating under a trade name; renewed every 3 years ($60)"],
-      ["City of Saskatoon Business Licence", "City of Saskatoon", "$135 new / $95 annual renewal", "Required for commercial spaces and home-based businesses within city limits"],
+      ["Legal-Name Sole Proprietorship", "ISC Corporate Registry", "$0 ISC fee", "Applies only when operating strictly under your exact legal first & last name with zero added words"],
+      ["Trade Name Search + Registration", "ISC Corporate Registry", "~$110–$130 CAD (~$50–$60 search + ~$57–$70 reg.)", "Required for any sole prop or partnership trade name; renewed every 3 years (~$60)"],
+      ["City of Saskatoon Business Licence", "City of Saskatoon", "$135 new / $95 annual renewal", "Separate municipal licence required for commercial spaces and home-based businesses within city limits"],
       ["CRA Business Number & GST (RT0001)", "Canada Revenue Agency", "$0 fee (Mandatory > $30,000)", "Mandatory once taxable worldwide sales exceed $30,000 over 4 consecutive quarters"],
       ["Saskatchewan PST Account (SETS)", "SK Ministry of Finance", "$0 fee (No $30k exemption)", "6% PST applies to taxable goods & services in SK regardless of small revenue volume"],
       ["WCB Employer Account", "Saskatchewan WCB", "Industry premium rate", "Mandatory if hiring workers or operating in covered construction/trade industries"]
@@ -124,22 +138,31 @@ export const SERVICE_LANDING_PAGES = {
     ],
     highlightsTitle: "Key Pitfalls When Starting a Business in Saskatchewan",
     highlights: [
+      "$0 Legal-Name Sole Proprietorship Rule: Operating strictly under your exact legal first and last name with zero added words requires $0 ISC trade name registration—but adding even one word (e.g., 'Consulting' or 'Services') triggers the ~$110–$130 ISC registration requirement.",
+      "ISC Registration vs. City of Saskatoon Municipal Business Licence: Provincial ISC registration only records your business name; it does not replace a City of Saskatoon municipal business licence ($135 new / $95 renewal), which is mandatory for both commercial and home-based businesses inside city limits.",
       "Saskatchewan PST Has Zero $30,000 Small-Supplier Exemption: Unlike federal GST, Saskatchewan requires PST collection and SETS registration from your first taxable sale if your offering is PST-taxable.",
-      "Operating Under a Trade Name Without Registration: Banks will typically refuse cheques payable to an unregistered trade name, and provincial penalties apply under The Business Names Registration Act.",
-      "Planning When to Incorporate: Once annual net profits exceed living draws by $30,000+ or commercial liability rises, transitioning cleanly to a corporation protects personal assets."
+      "Administrative Scope Boundary: Vici SaskStartupSolutions (Patrick Vachon, 539 Avenue I N, Saskatoon) is an administrative and bookkeeping practice—not a law firm and not a CPA firm—and we never promise guaranteed ISC processing timelines."
     ],
     faqs: [
       {
         q: "How much is the ISC fee to register a sole proprietorship in Saskatchewan?",
-        a: "The total statutory ISC government fee is $115 CAD ($50 for the name reservation request plus $65 for the business name registration). Renewals every three years carry a $60 statutory fee."
+        a: "The statutory ISC government total is ~$110–$130 CAD (~$50–$60 for the name search/reservation plus ~$57–$70 for the business name registration, typically $115 CAD). Renewals every three years carry a ~$60 statutory fee."
       },
       {
-        q: "Do home-based businesses need a City of Saskatoon business licence?",
-        a: "Yes. Both home-based and commercial businesses operating inside Saskatoon must apply for a City of Saskatoon Business Licence ($135 initial application fee, $95 annual renewal) subject to zoning compliance."
+        q: "When is registering a sole proprietorship in Saskatchewan $0?",
+        a: "Under Saskatchewan's $0 legal-name sole proprietorship rule, if you operate strictly under your own exact legal first and last name with zero added words (e.g., 'Jane Doe' rather than 'Jane Doe Consulting'), you do not need to pay ISC to register a trade name. You must still obtain any required municipal business licence, CRA BN9/GST (over $30,000), and SK PST (SETS) accounts."
+      },
+      {
+        q: "Is an ISC business name registration the same as a City of Saskatoon business licence?",
+        a: "No. Registering a trade name with ISC is a provincial registry filing (~$110–$130 CAD total), whereas a City of Saskatoon Business Licence ($135 initial application fee, $95 annual renewal) is a separate municipal requirement for both home-based and commercial businesses operating inside Saskatoon."
       },
       {
         q: "Do I need to register for Saskatchewan PST if I make under $30,000?",
         a: "Yes, if you sell PST-taxable goods or services in Saskatchewan. While federal GST provides a $30,000 small-supplier threshold, Saskatchewan PST (6%) has no small-supplier threshold."
+      },
+      {
+        q: "Does registering a business name in Saskatchewan give me limited liability?",
+        a: "No. A sole proprietorship or partnership registration does not create a separate legal entity—you remain personally liable for business debts and claims. If you need limited liability protection, you must incorporate under SBCA 2021. Vici SaskStartupSolutions (Patrick Vachon, 539 Avenue I N, Saskatoon) provides administrative filing support and is not a law firm or CPA firm."
       }
     ],
     relatedBlogSlugs: [
@@ -160,15 +183,15 @@ export const SERVICE_LANDING_PAGES = {
     shortTitle: "Bookkeeping Services Saskatoon",
     badge: "Monthly Cloud Bookkeeping & Payroll",
     h1: "Small Business Bookkeeping Services in Saskatoon & Across Saskatchewan",
-    seoTitle: "Bookkeeping Services Saskatoon | Monthly Small Business Bookkeeper | Vici",
+    seoTitle: "Bookkeeping Services Saskatoon | Monthly Cloud Bookkeeping & Payroll | Vici",
     seoDescription:
-      "Monthly small business bookkeeping in Saskatoon and remote bookkeeping across Saskatchewan. Bank reconciliations, 5% GST / 6% SK PST tracking, 2026 payroll support, and T2-ready ledgers.",
+      "Monthly bookkeeping services in Saskatoon & across Saskatchewan. Bank & credit card reconciliations, 5% GST & 6% SK PST SETS tracking, payroll remittances, QBO/Xero/Dext readiness & CSRS 4200 CPA handoff.",
     quickAnswerQuestion: "What is included in monthly small business bookkeeping in Saskatoon?",
     quickAnswer:
-      "Monthly bookkeeping in Saskatoon includes transaction categorization, bank and corporate credit card reconciliations, digital receipt archiving (CRA IC78-10R5 6-year rule), 5% GST Input Tax Credit tracking, 6% Saskatchewan PST reconciliations via SETS, payroll & 2026 CPP/CPP2/EI tracking, shareholder loan monitoring, and Profit & Loss plus Balance Sheet reporting ready for T2 or T2125 tax filing.",
+      "Monthly bookkeeping services in Saskatoon include full monthly bank and corporate credit card reconciliations, QBO/Xero/Dext digital receipt archiving (CRA IC78-10R5 6-year rule), 5% GST Input Tax Credit tracking, 6% Saskatchewan PST reconciliations via SETS, monthly CRA payroll remittances & 2026 CPP/CPP2/EI tracking, shareholder loan monitoring, and Profit & Loss plus Balance Sheet reporting packaged for year-end CSRS 4200 / CPA handoff.",
     introParagraphs: [
-      "Consistent monthly bookkeeping turns scattered receipts and bank feeds into clear decision-making data. For Saskatoon trades, consultants, retailers, and newly incorporated companies, clean monthly ledgers protect Input Tax Credits, flag cash-flow tightness early, and keep year-end corporate tax preparation predictable.",
-      "At Vici SaskStartupSolutions, we maintain audit-ready cloud ledgers built around Saskatchewan tax compliance—separating non-refundable 6% SK PST from recoverable 5% GST, enforcing strict shareholder loan tracking, and preparing clean trial balances your CPA or tax preparer can work with immediately."
+      "Consistent monthly bookkeeping turns scattered receipts and bank feeds into clear decision-making data. For Saskatoon trades, consultants, retailers, and newly incorporated companies, clean monthly ledgers protect Input Tax Credits, keep payroll remittances on schedule, and make year-end corporate tax preparation predictable.",
+      "Led by Patrick Vachon at 539 Avenue I N, Saskatoon, Vici SaskStartupSolutions maintains audit-ready cloud ledgers in QuickBooks Online (QBO), Xero, and Dext—separating non-refundable 6% SK PST in SETS from recoverable 5% GST, enforcing strict shareholder loan tracking, and preparing clean trial balances and working papers for seamless year-end CSRS 4200 / CPA handoff."
     ],
     comparisonTitle: "2026 Saskatchewan Payroll, Tax & Vehicle Benchmarks Tracked in Monthly Books",
     comparisonHeaders: ["2026 Compliance Metric", "Verified 2026 Rate / Ceiling", "Why It Matters for Your Books"],
@@ -182,36 +205,44 @@ export const SERVICE_LANDING_PAGES = {
     stepsTitle: "Our Structured Monthly Saskatoon Bookkeeping Workflow",
     steps: [
       {
-        name: "1. Digital Receipt & Bank Feed Sync",
-        text: "Automate QuickBooks Online or Xero bank feeds and mobile receipt capture so paper thermal receipts never fade before CRA's 6-year retention window."
+        name: "1. QBO, Xero & Dext Digital Receipt Sync",
+        text: "Configure QuickBooks Online (QBO) or Xero bank feeds paired with Dext receipt capture so paper thermal receipts never fade before CRA's 6-year retention window."
       },
       {
-        name: "2. Full Bank, Credit Card & Merchant Reconciliation",
-        text: "Match every Stripe, Square, Moneris, e-Transfer, and chequing line item against source invoices to verify zero unallocated suspense items."
+        name: "2. Monthly Bank & Credit Card Reconciliations",
+        text: "Reconcile every bank account, corporate credit card, Stripe, Square, Moneris, and e-Transfer line item against source invoices with zero unallocated suspense items."
       },
       {
-        name: "3. Sales Tax (GST + SETS PST) & Payroll Alignment",
-        text: "Reconcile collected GST/PST, Input Tax Credits, source deduction remittances (due 15th of following month), and contractor T5018/T4A totals."
+        name: "3. 5% GST, 6% SK PST SETS & Payroll Remittances",
+        text: "Track 5% GST Input Tax Credits, separate 6% Saskatchewan PST for SETS filings, and reconcile monthly CRA payroll source deduction remittances (due 15th of following month) plus contractor T5018/T4A totals."
       },
       {
-        name: "4. Monthly Financial Statements & Year-End Handoff",
-        text: "Deliver clean Profit & Loss and Balance Sheet statements plus year-end GIFI-aligned working papers ready for T2 corporate tax filing."
+        name: "4. Monthly Statements & Year-End CSRS 4200 / CPA Handoff",
+        text: "Deliver monthly Profit & Loss and Balance Sheet statements plus reconciled, GIFI-aligned year-end working papers ready for your CPA's CSRS 4200 Compilation Engagement or corporate T2 filing."
       }
     ],
     highlightsTitle: "Who Uses Vici SaskStartupSolutions Bookkeeping?",
     highlights: [
       "Sole Proprietors, Freelancers & Consultants: Clean Form T2125 expense categorization, home-office proration, and mileage log verification.",
       "Incorporated Trades & Contractors: Subcontractor payment tracking (T5018), equipment CCA tracking, and WCB assessable payroll summaries.",
-      "Remote Businesses Across Saskatchewan: Secure digital onboarding serving Regina, Prince Albert, Moose Jaw, Swift Current, and Yorkton."
+      "Remote Businesses Across Saskatchewan: Secure digital QBO/Xero/Dext onboarding serving Regina, Prince Albert, Moose Jaw, Swift Current, and Yorkton."
     ],
     faqs: [
       {
         q: "Can I keep digital receipts instead of paper shoeboxes in Saskatchewan?",
-        a: "Yes. Under CRA Information Circular IC78-10R5, clear, legible, complete, and backed-up electronic images of source receipts are fully valid for the mandatory 6-year retention period."
+        a: "Yes. Under CRA Information Circular IC78-10R5, clear, legible, complete, and backed-up electronic images of source receipts (such as through Dext) are fully valid for the mandatory 6-year retention period."
       },
       {
-        q: "Are you a CPA firm or an administrative bookkeeping practice?",
-        a: "We are an independent bookkeeping, corporate registry, and tax administration practice—not a Chartered Professional Accountant (CPA) public accounting firm. We maintain clean, reconciled books and compile organized year-end packages that integrate seamlessly with your chosen CPA."
+        q: "What accounting software do you support for Saskatoon bookkeeping?",
+        a: "We work primarily in QuickBooks Online (QBO) and Xero paired with Dext for automated receipt capture, ensuring clean monthly bank and credit card reconciliations and audit-ready CRA documentation."
+      },
+      {
+        q: "Do you handle monthly payroll remittances and 6% SK PST SETS tracking?",
+        a: "Yes. Our monthly bookkeeping scope includes tracking 5% federal GST Input Tax Credits, separating non-refundable 6% Saskatchewan PST for SETS filings, and coordinating monthly CRA payroll source deduction remittances (due by the 15th of the following month)."
+      },
+      {
+        q: "Are you a CPA firm, and how does year-end CSRS 4200 / CPA handoff work?",
+        a: "Vici SaskStartupSolutions (led by Patrick Vachon at 539 Avenue I N, Saskatoon) is an independent bookkeeping, corporate registry, and tax administration practice—not a Chartered Professional Accountant (CPA) firm and not a law firm. We maintain reconciled monthly books and compile organized year-end working papers so your chosen CPA can complete a CSRS 4200 Compilation Engagement or corporate T2 return without costly cleanup."
       },
       {
         q: "Do you handle corporate T2 tax filing coordination too?",
@@ -461,12 +492,12 @@ export const SERVICE_LANDING_PAGES = {
     shortTitle: "Starting a Business in Saskatoon",
     badge: "First-Time Founder Startup Guidance",
     h1: "Help Starting a Business in Saskatoon & Saskatchewan",
-    seoTitle: "Help Starting a Business in Saskatoon | First-Time Founder Setup | Vici",
+    seoTitle: "Starting a Business in Saskatchewan & Saskatoon | Founder Setup Guide | Vici",
     seoDescription:
-      "Expert help starting a business in Saskatoon. First-time business owner support, sole proprietorship vs corporation, ISC registration, CRA GST/PST setup, and municipal licences.",
-    quickAnswerQuestion: "What are the key steps to start a business in Saskatoon in 2026?",
+      "Starting a business in Saskatchewan? Local Saskatoon help from Patrick Vachon: sole proprietorship ($0 legal name or ~$110–$130 ISC) vs. incorporation ($255–$305 ISC, no NUANS), City licence, CRA BN9 & 6% SK PST.",
+    quickAnswerQuestion: "What are the key steps to start a business in Saskatchewan in 2026?",
     quickAnswer:
-      "To start a business in Saskatoon in 2026: (1) Choose your business structure (sole proprietorship vs. Saskatchewan corporation under SBCA 2021); (2) Reserve your business name with Information Services Corporation (ISC) for $50; (3) Register your business name ($65 for sole prop/partnership) or file Articles of Incorporation ($255); (4) Obtain a City of Saskatoon Business Licence ($135 initial fee); (5) Register for a CRA Business Number (GST RT0001 mandatory over $30,000 gross revenue) and Saskatchewan SETS account (6% PST); (6) Open a dedicated commercial business bank account; and (7) Establish cloud bookkeeping in QuickBooks Online or Xero.",
+      "To start a business in Saskatoon or anywhere in Saskatchewan in 2026: (1) Choose your structure ($0 legal-name sole proprietorship, ~$110–$130 ISC trade name registration, or $255 numbered / $305 named Saskatchewan corporation under SBCA 2021 — no NUANS required); (2) Obtain a municipal licence such as the City of Saskatoon Business Licence ($135 initial fee); (3) Register for a CRA Business Number (GST RT0001 mandatory over $30,000 gross revenue) and Saskatchewan SETS account (6% PST); (4) Open a dedicated commercial business bank account; and (5) Establish cloud bookkeeping in QuickBooks Online, Xero, and Dext.",
     introParagraphs: [
       "Starting a new business in Saskatoon is an exciting milestone, but navigating provincial corporate registries, municipal licensing, and Canada Revenue Agency (CRA) compliance can feel overwhelming for first-time founders. From deciding whether to register a trade name or incorporate under The Business Corporations Act, 2021 (SBCA 2021), every early legal and administrative decision directly impacts your liability, tax burden, and future financing.",
       "At Vici SaskStartupSolutions, located at 539 Avenue I N in Saskatoon, founder Patrick Vachon provides hands-on startup guidance and administrative support for first-time business owners, freelancers, and growing trade contractors. We guide you step-by-step through name reservations, ISC filings, CRA tax accounts, Saskatchewan PST registration, City of Saskatoon licensing, and stress-free cloud bookkeeping setup."
@@ -511,6 +542,10 @@ export const SERVICE_LANDING_PAGES = {
     ],
     faqs: [
       {
+        q: "What is the cheapest way to start a business in Saskatchewan?",
+        a: "Under Saskatchewan's $0 legal-name sole proprietorship rule, operating strictly under your exact legal first and last name with zero added words costs $0 in ISC name registration fees, though you still need any required municipal business licence ($135 in Saskatoon) and a Saskatchewan SETS PST account if selling taxable goods or services. Registering a trade name with ISC costs ~$110–$130 CAD, while incorporating costs $255 (numbered) or $305 (named) in ISC statutory fees."
+      },
+      {
         q: "Do I need a business licence to run a home-based business in Saskatoon?",
         a: "Yes. The City of Saskatoon requires all businesses operating within city limits—including home-based consultancies, online stores, and independent freelancers—to hold a valid municipal business licence. The initial application fee is $135 CAD, renewed annually for $95 CAD."
       },
@@ -519,12 +554,16 @@ export const SERVICE_LANDING_PAGES = {
         a: "For federal GST, registration with the CRA is mandatory once your worldwide taxable sales exceed $30,000 CAD across four consecutive calendar quarters. However, for Saskatchewan PST (6%), there is NO small supplier exemption: any business selling taxable goods or services in Saskatchewan must register a SETS account with the Ministry of Finance before making their first taxable sale."
       },
       {
+        q: "How long does it take to register or incorporate a business in Saskatchewan?",
+        a: "Processing times depend on Information Services Corporation (ISC) examiner queues and completeness of your submission. We never promise guaranteed incorporation or registration timelines, but we prepare your Form 1–3 or trade name paperwork accurately to avoid examiner rejections."
+      },
+      {
         q: "Can I transition from a sole proprietorship to a corporation later?",
         a: "Yes. Many founders start as a sole proprietorship to test their business concept and incorporate once annual net profits exceed personal living expenses (typically $70,000+). We assist with sole proprietorship dissolution and corporate transition under SBCA 2021."
       },
       {
-        q: "What support does Vici SaskStartupSolutions provide for new founders?",
-        a: "We provide complete start-to-finish administrative support: ISC name search and registration, municipal licensing guidance, CRA tax account registration, business banking documentation, digital bookkeeping setup, and ongoing compliance monitoring."
+        q: "Can Patrick Vachon at Vici SaskStartupSolutions give legal or CPA tax advice?",
+        a: "No. Vici SaskStartupSolutions (led by Patrick Vachon at 539 Avenue I N, Saskatoon) is an administrative startup, registry, and bookkeeping practice—not a law firm and not a CPA firm. We handle your registrations, bookkeeping, and compliance administration and coordinate with your chosen lawyer or CPA whenever formal legal or public accounting advice is needed."
       }
     ],
     relatedBlogSlugs: [
