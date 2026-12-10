@@ -591,5 +591,61 @@ export const BLOG_FAQS = {
         "q": "Do I need a City of Saskatoon licence if I run an online or consulting business from home?",
         "a": "Yes. Home-based businesses operating inside Saskatoon must hold a City of Saskatoon Home-Based Business Licence ($135 initial application / $95 annual renewal) and meet residential zoning rules."
     }
+],
+  "named-vs-numbered-company-saskatchewan-incorporation-cost": [
+    {
+        "q": "How much does it cost to incorporate a named vs numbered company in Saskatchewan?",
+        "a": "In Saskatchewan, ISC government fees are $255 for a numbered corporation and $305 for a named corporation ($50 name reservation + $255 Articles of Incorporation). No NUANS report is required."
+    },
+    {
+        "q": "Can a numbered Saskatchewan company use a business name later?",
+        "a": "Yes. A numbered corporation can register an operating-as trade name (DBA) through ISC, though doing so adds roughly $110\u2013$130 in additional name reservation and registration fees plus 3-year renewals."
+    },
+    {
+        "q": "Do I need a NUANS report to incorporate in Saskatchewan?",
+        "a": "No. Saskatchewan does not use federal NUANS reports; all corporate name searches and reservations are processed directly through Information Services Corporation (ISC)."
+    }
+],
+  "city-of-saskatoon-business-licence-renewal-sets-pst-guide": [
+    {
+        "q": "How much is a City of Saskatoon business licence renewal in 2026?",
+        "a": "A standard City of Saskatoon Business Licence annual renewal is $95, while an initial new business licence application is $135."
+    },
+    {
+        "q": "Does renewing my Saskatoon business licence also renew my ISC registration?",
+        "a": "No. The City of Saskatoon municipal licence is separate from Information Services Corporation (ISC). Corporations must still file an ISC annual return ($60 on time), and sole proprietorships/partnerships must renew trade names every 3 years."
+    },
+    {
+        "q": "Do I need a Saskatchewan SETS PST account if I have a Saskatoon business licence?",
+        "a": "If you sell taxable goods or taxable services in Saskatchewan, yes. Saskatchewan PST (6%) has no $30,000 small-supplier exemption and must be registered and filed through Saskatchewan eTax Services (SETS)."
+    }
+],
+  "saskatchewan-isc-annual-return-late-fee-revival-guide": [
+    {
+        "q": "How much is the Saskatchewan ISC annual return fee and late penalty?",
+        "a": "An on-time Saskatchewan ISC Corporate Annual Return costs $60 CAD. If filed after the deadline, the fee increases to $110 CAD due to the $50 statutory late penalty."
+    },
+    {
+        "q": "Does an inactive Saskatchewan corporation have to file an ISC annual return?",
+        "a": "Yes. Every active corporation on the Saskatchewan registry must file an annual return every year regardless of whether it earned revenue, or it risks being struck off the registry."
+    },
+    {
+        "q": "How do you fix a struck-off Saskatchewan corporation?",
+        "a": "To restore a corporation that was struck off for missing annual returns, you must file Articles of Revival with ISC and pay all overdue annual return fees and late penalties."
+    }
+],
+  "saskatoon-bookkeeping-cleanup-cra-audit-readiness-guide": [
+    {
+        "q": "Can I keep business receipts digitally in Saskatchewan for a CRA audit?",
+        "a": "Yes. The CRA accepts digital receipts and cloud accounting records as long as they are legible, show itemized tax/vendor details, are stored in an exportable format, and are retained for at least 6 years."
+    },
+    {
+        "q": "How far back do I need to go for a bookkeeping cleanup?",
+        "a": "A cleanup should start from the closing date of your most recently reconciled and filed tax year so that opening balances tie out cleanly for your next T2 or T2125 return."
+    },
+    {
+        "q": "What if I mixed personal and business expenses in my corporate bank account?",
+        "a": "During a bookkeeping cleanup, personal transactions are separated from deductible business expenses and tracked in a Shareholder Loan account so your corporate tax return remains accurate."
+    }
 ]
 };
