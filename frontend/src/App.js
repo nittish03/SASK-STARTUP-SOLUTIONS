@@ -22,6 +22,7 @@ const Blog = lazy(() => import("@/pages/Blog"));
 const BlogPost = lazy(() => import("@/pages/BlogPost"));
 const Sitemap = lazy(() => import("@/pages/Sitemap"));
 const ServiceLandingPage = lazy(() => import("@/pages/ServiceLandingPage"));
+const DigitalGrowthPartner = lazy(() => import("@/pages/DigitalGrowthPartner"));
 const NotFound = lazy(() => import("@/pages/NotFound"));
 
 function BlogRedirect() {
