@@ -647,5 +647,47 @@ export const BLOG_FAQS = {
         "q": "What if I mixed personal and business expenses in my corporate bank account?",
         "a": "During a bookkeeping cleanup, personal transactions are separated from deductible business expenses and tracked in a Shareholder Loan account so your corporate tax return remains accurate."
     }
+],
+  "saskatchewan-partnership-registration-general-vs-limited-guide": [
+    {
+        "q": "How much does it cost to register a partnership in Saskatchewan?",
+        "a": "Through ISC in Saskatchewan, a General Partnership costs $115 CAD total ($50 name reservation + $65 registration, $60 renewal every 3 years), while a Limited Partnership costs $305 CAD total ($50 name reservation + $255 registration)."
+    },
+    {
+        "q": "Are partners personally liable in a Saskatchewan General Partnership?",
+        "a": "Yes. Under The Partnership Act (Saskatchewan), every general partner carries unlimited joint and several personal liability for the debts and obligations of the partnership."
+    },
+    {
+        "q": "Do Saskatchewan partnerships need to renew their registration?",
+        "a": "Yes. General Partnerships and business trade names in Saskatchewan must be renewed with ISC every 3 years ($60 government fee)."
+    }
+],
+  "saskatchewan-company-annual-meeting-written-resolution-sbca-2021": [
+    {
+        "q": "Does a small Saskatchewan corporation have to hold an annual general meeting?",
+        "a": "Under The Business Corporations Act, 2021, a private Saskatchewan corporation can satisfy its annual meeting requirement by having all voting shareholders sign a unanimous written resolution in lieu of holding a physical meeting."
+    },
+    {
+        "q": "What must be included in an annual shareholder resolution in Saskatchewan?",
+        "a": "An annual written resolution typically covers receiving the year-end financial statements, electing directors, waiving the appointment of an auditor (for private corporations), and ratifying the prior year's acts of directors and officers."
+    },
+    {
+        "q": "Does filing an ISC annual return replace corporate minute book resolutions?",
+        "a": "No. The ISC annual return updates the public provincial registry, whereas annual shareholder resolutions and the Register of Individuals with Significant Control must be maintained internally in your corporate minute book."
+    }
+],
+  "saskatchewan-corporate-tax-rates-2026-t2-saskatoon-guide": [
+    {
+        "q": "What is the Saskatchewan small business corporate tax rate in 2026?",
+        "a": "In 2026, qualifying Saskatchewan CCPCs pay 10% combined (9% federal + 1% provincial) on the first $500,000 of active business income, and 16% combined (15% federal + 1% provincial) between $500,000 and $600,000."
+    },
+    {
+        "q": "Why does Saskatchewan have a $600,000 small business limit?",
+        "a": "Saskatchewan sets its provincial small business threshold at $600,000\u2014$100,000 higher than the federal $500,000 limit\u2014allowing businesses between $500K and $600K to pay just 1% provincial tax instead of 12%."
+    },
+    {
+        "q": "When are Saskatchewan T2 corporate taxes due vs. the T2 return?",
+        "a": "For eligible CCPCs, any corporate tax balance owing must be paid within 3 months of fiscal year-end to avoid interest, while the T2 return must be filed within 6 months of year-end."
+    }
 ]
 };
