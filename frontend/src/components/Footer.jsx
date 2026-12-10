@@ -63,6 +63,7 @@ export default function Footer() {
               </li>
             ))}
           </ul>
+          <div className="mt-2"><Link to="/digital-growth-partner" className="font-sans text-sm font-semibold text-white transition-all hover:underline hover:underline-offset-4">Digital Growth Partner</Link></div>
         </nav>
 
         {/* Specialized Solutions */}
@@ -81,6 +82,7 @@ export default function Footer() {
               </li>
             ))}
           </ul>
+          <div className="mt-2"><Link to="/digital-growth-partner" className="font-sans text-sm font-semibold text-white transition-all hover:underline hover:underline-offset-4">Digital Growth Partner</Link></div>
         </nav>
 
         {/* Physical Office NAP */}

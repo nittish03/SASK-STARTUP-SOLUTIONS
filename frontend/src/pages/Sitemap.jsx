@@ -22,6 +22,7 @@ const PAGES = [
   { to: "/contact", label: "Contact Us", desc: "Phone, email, address, hours and contact form" },
   { to: "/faq", label: "FAQ", desc: "Common questions about our services and process" },
   { to: "/blogs", label: "Blogs & Practical Guides", desc: "Guides for Saskatchewan small businesses" },
+  { to: "/digital-growth-partner", label: "Digital Growth Partner", desc: "SEO, AEO, GEO & web engineering partnership with NB03 (aiseoxperts.com)" },
 ];
 
 export default function Sitemap() {

@@ -148,6 +148,7 @@ function App() {
                 <Route path="/blog" element={<Navigate to="/blogs" replace />} />
                 <Route path="/blog/:slug" element={<BlogRedirect />} />
                 <Route path="/sitemap" element={<Sitemap />} />
+                <Route path="/digital-growth-partner" element={<DigitalGrowthPartner />} />
                 <Route path="/admin" element={<Admin />} />
                 <Route path="/portal" element={<Portal />} />
                 <Route path="*" element={<NotFound />} />
