@@ -50,7 +50,7 @@ const SERVICE_DETAILS = [
     img: "https://images.pexels.com/photos/7821934/pexels-photo-7821934.jpeg?auto=compress&cs=tinysrgb&w=800",
     alt: "A person completing a corporate form with a pen",
     paragraphs: [
-      "Corporate tax filing doesn't have to be stressful. Our T2 corporate tax filing administration service manages the entire process for your Saskatchewan corporation — from gathering financial documents and preparing your corporate tax return, to coordinating submission to the Canada Revenue Agency (CRA) on your behalf. We help startups and growing companies stay ahead of T2 filing deadlines, avoid late-filing penalties, and maintain clean, compliant corporate tax records year after year.",
+      "Corporate tax filing doesn't have to be stressful. Our T2 corporate tax filing administration service manages the entire process for your Saskatchewan corporation, from gathering financial documents and preparing your corporate tax return, to coordinating submission to the Canada Revenue Agency (CRA) on your behalf. We help startups and growing companies stay ahead of T2 filing deadlines, avoid late-filing penalties, and maintain clean, compliant corporate tax records year after year.",
       "If you've recently incorporated in Saskatchewan and have never filed a T2 return, or you're unsure what CRA requires of your corporation each year, this service removes the guesswork. For founders who've been searching for reliable T2 filing help in Saskatoon, this is where startups get it handled correctly and on time.",
     ],
     faqs: [
@@ -67,7 +67,7 @@ const SERVICE_DETAILS = [
     img: "https://images.pexels.com/photos/11482790/pexels-photo-11482790.jpeg?auto=compress&cs=tinysrgb&w=800",
     alt: "Facade of an official registry building with stone columns",
     paragraphs: [
-      "Need to register a business name Saskatchewan or looking for business registration help Saskatoon? Our business registration services Saskatoon assist founders who want to register a small business Saskatoon, sole proprietorship registration help Saskatchewan, or partnership registration help Saskatchewan. Staying compliant with Saskatchewan's Information Services Corporation (ISC) Registry is easy to overlook — and costly to miss.",
+      "Need to register a business name Saskatchewan or looking for business registration help Saskatoon? Our business registration services Saskatoon assist founders who want to register a small business Saskatoon, sole proprietorship registration help Saskatchewan, or partnership registration help Saskatchewan. Staying compliant with Saskatchewan's Information Services Corporation (ISC) Registry is easy to overlook, and costly to miss.",
       "We walk you through the business name registration process Saskatchewan, explain exactly what do I need to register a business name Saskatchewan, and detail the statutory business registration cost Saskatchewan. In addition, we manage mandatory annual return filing Saskatchewan corporation and provide dedicated ISC annual return help Saskatoon so you avoid missed deadlines, late fees, and corporate strike-offs.",
     ],
     faqs: [
@@ -84,7 +84,7 @@ const SERVICE_DETAILS = [
     img: "https://images.pexels.com/photos/7718714/pexels-photo-7718714.jpeg?auto=compress&cs=tinysrgb&w=800",
     alt: "An organized desk flat lay with notebooks, laptop and office tools",
     paragraphs: [
-      "Running a startup means wearing every hat — founder, operator, and accountant all at once. Our All in One Basic Service Package takes the full compliance workload off your plate in a single engagement, combining Bookkeeping, T2 Corporate Filing Administration, and Saskatchewan ISC Registry Administration into one streamlined service. It's the most efficient way for Saskatoon startups and growing Saskatchewan businesses to stay financially organized, tax-compliant, and registry-current — without juggling multiple providers or deadlines.",
+      "Running a startup means wearing every hat: founder, operator, and accountant all at once. Our All in One Basic Service Package takes the full compliance workload off your plate in a single engagement, combining Bookkeeping, T2 Corporate Filing Administration, and Saskatchewan ISC Registry Administration into one streamlined service. It's the most efficient way for Saskatoon startups and growing Saskatchewan businesses to stay financially organized, tax-compliant, and registry-current, without juggling multiple providers or deadlines.",
       "This package is built for founders who want one point of contact handling all their compliance needs, rather than coordinating separately with a bookkeeper, tax preparer, and registry administrator.",
     ],
     faqs: [
@@ -117,15 +117,15 @@ const SERVICE_DETAILS = [
     img: "https://images.pexels.com/photos/3874033/pexels-photo-3874033.jpeg?auto=compress&cs=tinysrgb&w=800",
     alt: "Two people shaking hands across a cafe table over coffee and a notebook",
     paragraphs: [
-      "Every client relationship starts with a conversation, not a contract. Book a free, no-obligation 30-minute introduction appointment with our Saskatoon team to walk through your current bookkeeping, corporate tax, and registry situation. We'll review where things stand, identify any gaps or upcoming deadlines, and show you exactly how our bookkeeping, T2 filing, and ISC Registry administration services can support your startup's growth — with zero pressure and zero commitment.",
+      "Every client relationship starts with a conversation, not a contract. Book a free, no-obligation 30-minute introduction appointment with our Saskatoon team to walk through your current bookkeeping, corporate tax, and registry situation. We'll review where things stand, identify any gaps or upcoming deadlines, and show you exactly how our bookkeeping, T2 filing, and ISC Registry administration services can support your startup's growth, with zero pressure and zero commitment.",
     ],
     faqs: [],
   },
 ];
 
-const DEFAULT_INTRO = "Bookkeeping, T2 corporate tax filing, and ISC Registry administration — built for startups and growing businesses across Saskatoon, Saskatchewan. Whether you need ongoing bookkeeping services, help with your corporate tax return filing, or support managing your Saskatchewan ISC Registry filings, our team handles the paperwork so you can focus on running your business. Choose a single service below, or save with our all-in-one Basic Service Package — every engagement starts with a free, no-obligation introduction appointment.";
+const DEFAULT_INTRO = "Bookkeeping, T2 corporate tax filing, and ISC Registry administration, built for startups and growing businesses across Saskatoon, Saskatchewan. Whether you need ongoing bookkeeping services, help with your corporate tax return filing, or support managing your Saskatchewan ISC Registry filings, our team handles the paperwork so you can focus on running your business. Choose a single service below, or save with our all-in-one Basic Service Package. Every engagement starts with a free, no-obligation introduction appointment.";
 const DEFAULT_CLOSING_HEADING = "Ready to get organized?";
-const DEFAULT_CLOSING_TEXT = "Book your free introduction appointment today and email us your completed intake form. Let Vici SaskStartupSolutions handle your bookkeeping, T2 corporate filing, and ISC Registry administration — so you can focus on growing your Saskatchewan business.";
+const DEFAULT_CLOSING_TEXT = "Book your free introduction appointment today and email us your completed intake form. Let Vici SaskStartupSolutions handle your bookkeeping, T2 corporate filing, and ISC Registry administration, so you can focus on growing your Saskatchewan business.";
 
 function ServiceFaq({ faqs, slug }) {
   const [open, setOpen] = useState(-1);
@@ -258,8 +258,8 @@ export default function Services() {
   return (
     <div data-testid="services-page">
       <Seo
-        title="Business Incorporation, Bookkeeping & T2 Tax Services Saskatoon | Vici"
-        description="Comprehensive small business bookkeeping, Saskatchewan ISC business incorporation, T2 corporate tax filing administration, and annual returns in Saskatoon, SK."
+        title="Saskatoon Bookkeeping, Incorporation & T2 Tax Services | Vici"
+        description="Saskatoon bookkeeping, incorporation & T2 tax services, plus Saskatchewan ISC registry & annual returns. Book a free 30-minute consultation today."
         path="/services"
         schema={servicesSchema}
       >
@@ -431,6 +431,15 @@ export default function Services() {
                 </Link>
                 <Link to="/isc-annual-returns-saskatoon" className="rounded-full border-2 border-bookgreen px-5 py-2 font-sans text-xs font-semibold uppercase tracking-wide text-bookgreen transition-colors hover:bg-bookgreen hover:text-white">
                   ISC Annual Returns &amp; Registry
+                </Link>
+                <Link to="/corporate-tax-t2-saskatoon" className="rounded-full border-2 border-bookgreen px-5 py-2 font-sans text-xs font-semibold uppercase tracking-wide text-bookgreen transition-colors hover:bg-bookgreen hover:text-white">
+                  Corporate Tax &amp; T2 Filing Saskatoon
+                </Link>
+                <Link to="/starting-a-business-saskatoon" className="rounded-full border-2 border-bookgreen px-5 py-2 font-sans text-xs font-semibold uppercase tracking-wide text-bookgreen transition-colors hover:bg-bookgreen hover:text-white">
+                  Starting a Business in Saskatoon
+                </Link>
+                <Link to="/minute-book-share-structure-saskatchewan" className="rounded-full border-2 border-bookgreen px-5 py-2 font-sans text-xs font-semibold uppercase tracking-wide text-bookgreen transition-colors hover:bg-bookgreen hover:text-white">
+                  Minute Books &amp; Share Structure SK
                 </Link>
                 <Link to="/multilingual-newcomer-business-saskatoon" className="rounded-full border-2 border-bookgreen px-5 py-2 font-sans text-xs font-semibold uppercase tracking-wide text-bookgreen transition-colors hover:bg-bookgreen hover:text-white">
                   Multilingual Newcomer Setup

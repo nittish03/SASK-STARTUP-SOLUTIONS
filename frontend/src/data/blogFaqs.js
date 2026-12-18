@@ -773,5 +773,41 @@ export const BLOG_FAQS = {
         "q": "Is a credit card statement enough proof for a CRA or Saskatchewan PST audit?",
         "a": "No. Credit card statements do not itemize goods purchased or vendor GST numbers; you must retain the itemized vendor invoice or receipt."
     }
+],
+  "remote-bookkeeping-saskatchewan-regina-prince-albert-moose-jaw-qbo-xero": [
+    {
+        "q": "Can I use a Saskatoon bookkeeper if my business is in Regina, Prince Albert, or Moose Jaw?",
+        "a": "Yes. Using QuickBooks Online (QBO), Xero, Dext, and read-only bank feeds, Patrick Vachon's Saskatoon practice serves businesses across Regina, Prince Albert, Moose Jaw, Swift Current, Yorkton, and rural Saskatchewan with the same monthly cadence as local clients."
+    },
+    {
+        "q": "Are digital receipts stored in Dext or QBO valid for CRA and SK PST audits?",
+        "a": "Yes. Under CRA IC78-10R5, digital copies of itemized receipts are accepted for 6 years as long as they are legible, complete, unaltered, and backed up in an accessible format in Canada."
+    },
+    {
+        "q": "Do you replace my CPA or file CSRS 4200 financial statements?",
+        "a": "No. Vici SaskStartupSolutions is not a CPA firm or law firm. We maintain clean monthly books, GST/PST schedules, and year-end working papers so your appointed CPA can efficiently prepare CSRS 4200 compilation statements and corporate tax filings."
+    },
+    {
+        "q": "What software platforms do you support for remote Saskatchewan bookkeeping?",
+        "a": "We primarily work in QuickBooks Online (QBO) and Xero paired with Dext for receipt capture, and we coordinate smoothly with Canadian payroll providers and Saskatchewan SETS PST reporting."
+    }
+],
+  "bookkeeping-for-consultants-freelancers-saskatoon-t2125-vs-corp": [
+    {
+        "q": "What expenses can Saskatoon freelancers and consultants deduct on Form T2125?",
+        "a": "Common T2125 deductions include software subscriptions, bookkeeping and insurance fees, advertising, 50% of client meals, prorated home-office expenses (based on square footage), and the business-use portion of vehicle expenses supported by a mileage log."
+    },
+    {
+        "q": "What are the 2026 CRA mileage rates for business driving in Saskatchewan?",
+        "a": "For 2026, the CRA reasonable automobile allowance rates are $0.73 per kilometre for the first 5,000 business kilometres and $0.67 per kilometre thereafter, requiring a contemporaneous log of dates, destinations, business purposes, and odometer readings."
+    },
+    {
+        "q": "Do Saskatoon consultants need to register for GST and 6% SK PST right away?",
+        "a": "Federal 5% GST becomes mandatory once worldwide taxable revenues exceed $30,000 over four consecutive quarters (or in a single quarter). However, Saskatchewan 6% PST has no small-supplier threshold and applies immediately via SETS if your specific consulting or IT service is PST-taxable."
+    },
+    {
+        "q": "How much does it cost to incorporate a consulting business in Saskatchewan?",
+        "a": "ISC government filing fees under SBCA 2021 are $255 for a numbered Saskatchewan corporation or $305 for a named corporation (including the $50 name reservation), plus optional administrative setup and minute book services."
+    }
 ]
 };

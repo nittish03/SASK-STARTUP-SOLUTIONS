@@ -8,7 +8,7 @@ Hours: Mon-Sun 8:00 AM - 8:00 PM CST
 Languages: English, French, Russian, Armenian
 Nature of Practice: Independent business administration, bookkeeping, and Saskatchewan ISC corporate registry services. Strictly NOT a Chartered Professional Accountant (CPA) public accounting firm and NOT a law firm. Coordinates with client-appointed CPAs (e.g., CSRS 4200 compilations) and lawyers.
 Canonical Sitemap: https://saskstartupsolutions.ca/sitemap.xml
-Total Canonical URLs: 65
+Total Canonical URLs: 67
 
 ## Core Service & Information Pages (18)
 - https://saskstartupsolutions.ca
@@ -30,7 +30,7 @@ Total Canonical URLs: 65
 - https://saskstartupsolutions.ca/sitemap
 - https://saskstartupsolutions.ca/digital-growth-partner
 
-## Statutory Business & Tax Guides (47)
+## Statutory Business & Tax Guides (49)
 - https://saskstartupsolutions.ca/blogs/small-business-bookkeeping-saskatoon
 - https://saskstartupsolutions.ca/blogs/t2-corporate-tax-filing-saskatchewan
 - https://saskstartupsolutions.ca/blogs/saskatchewan-business-registration-isc-annual-returns
@@ -78,3 +78,5 @@ Total Canonical URLs: 65
 - https://saskstartupsolutions.ca/blogs/saskatchewan-trades-construction-pst-wcb-t5018-bookkeeping-guide
 - https://saskstartupsolutions.ca/blogs/how-to-transfer-sole-proprietorship-to-corporation-saskatchewan-guide
 - https://saskstartupsolutions.ca/blogs/saskatchewan-digital-receipts-bookkeeping-records-cra-ic78-10r5
+- https://saskstartupsolutions.ca/blogs/remote-bookkeeping-saskatchewan-regina-prince-albert-moose-jaw-qbo-xero
+- https://saskstartupsolutions.ca/blogs/bookkeeping-for-consultants-freelancers-saskatoon-t2125-vs-corp

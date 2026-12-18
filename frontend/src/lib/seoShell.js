@@ -1,10 +1,10 @@
 /** Homepage tags that must match frontend/public/index.html (no-JS crawlers). */
 
 export const HOME_TITLE =
-  "Saskatoon Bookkeeping & Tax Setup | Vici";
+  "Bookkeeping, Incorporation & T2 Tax Saskatoon | Vici";
 
 export const HOME_DESCRIPTION =
-  "Bookkeeping, T2 filing, and ISC registry for Saskatoon businesses. Book a free introduction.";
+  "Bookkeeping Saskatoon, incorporate a business in Saskatoon, and Saskatchewan ISC registry & T2 tax admin. Book your free 30-minute consultation today.";
 
 export const HOME_URL = "https://saskstartupsolutions.ca/";
 

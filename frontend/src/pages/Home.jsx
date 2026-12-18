@@ -94,7 +94,7 @@ export default function Home() {
               {c.carouselHeading || "The work behind your growth"}
             </h2>
             <p className="mt-4 max-w-2xl font-serif text-base leading-relaxed text-black/80 sm:text-lg">
-              {c.carouselText || "A look at the careful, hands-on work we do every day — and the city we're proud to call home."}
+              {c.carouselText || "A look at the careful, hands-on work we do every day, and the city we're proud to call home."}
             </p>
           </Reveal>
           <Reveal delay={0.15} className="mt-10">
@@ -164,7 +164,7 @@ export default function Home() {
                 {c.patrickHeading || "Patrick Vachon"}
               </h2>
               <p data-testid="meet-patrick-text" className="mt-5 font-serif text-base leading-relaxed text-black/85 sm:text-lg">
-                {c.patrickText || "Good business administration isn't just about managing numbers — it’s about delivering exceptional customer service and giving owners peace of mind. Drawing on real-world experience building and operating local businesses, Patrick turns chaotic back-office tasks into clean, reliable systems — from full-service bookkeeping and T2 corporate filing to ISC Registry administration — so you always have total clarity on how your business is performing."}
+                {c.patrickText || "Good business administration isn't just about managing numbers, it’s about delivering exceptional customer service and giving owners peace of mind. Drawing on real-world experience building and operating local businesses, Patrick turns chaotic back-office tasks into clean, reliable systems (from full-service bookkeeping and T2 corporate filing to ISC Registry administration) so you always have total clarity on how your business is performing."}
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link to="/booking" data-testid="meet-patrick-book-btn"
@@ -252,7 +252,7 @@ export default function Home() {
                 <span className="block">{c.heroLine3 || "the Paperwork."}</span>
               </h1>
               <p data-testid="home-hero-para-1" className="mt-10 text-left font-serif text-base leading-relaxed text-white sm:text-lg">
-                {c.heroPara1 || "Running a startup means juggling a hundred things. Bookkeeping. Tax filing. Corporate registry requirements. We take the paperwork off your plate—so you can focus on what you do best: building your business."}
+                {c.heroPara1 || "Running a startup means juggling a hundred things. Bookkeeping. Tax filing. Corporate registry requirements. We take the paperwork off your plate, so you can focus on what you do best: building your business."}
               </p>
               <p data-testid="home-hero-para-2" className="mt-6 text-left font-serif text-base leading-relaxed text-white sm:text-lg">
                 {c.heroPara2 || "Vici SaskStartupSolution specializes in bookkeeping, T2 corporate tax filing, and Saskatchewan ISC Registry administration for startups and growing companies. We keep your finances accurate, your filings on time, and your business compliant."}
@@ -260,7 +260,7 @@ export default function Home() {
               <Reveal delay={0.75}>
                 <div className="mt-10 border-l-4 border-spring pl-6">
                   <p data-testid="home-hero-callout" className="text-left font-serif text-lg leading-relaxed text-white sm:text-xl">
-                    {c.heroCallout || "Ready to get organized? Book an introduction with us—no obligation. We'll review your situation and show you exactly how we can help."}
+                    {c.heroCallout || "Ready to get organized? Book an introduction with us, no obligation. We'll review your situation and show you exactly how we can help."}
                   </p>
                   <Link to="/booking" data-testid="home-hero-book-btn"
                     className="group mt-6 inline-flex items-center gap-2 rounded-full bg-mantis px-7 py-3 font-sans text-sm font-semibold uppercase tracking-wide text-black transition-transform duration-300 hover:scale-105">
