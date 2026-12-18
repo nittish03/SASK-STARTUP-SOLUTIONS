@@ -1438,6 +1438,117 @@ STATIC_BLOG_POSTS.push({
     }
   ]
 });
+STATIC_BLOG_POSTS.push({
+  "id": "post-55",
+  "slug": "saskatchewan-salary-vs-dividend-2026-ccpc-cpp2-rrsp-guide",
+  "title": "Salary vs. Dividends in Saskatchewan (2026): CCPC Tax Integration, CPP2 & RRSP Guide",
+  "seo_title": "Salary vs Dividends Saskatchewan 2026 | CCPC & CPP2 Guide | Vici",
+  "seo_description": "Paying yourself from a Saskatchewan corporation in 2026: compare T4 salary (RRSP room, CPP/CPP2) vs non-eligible dividends & how clean books support your CPA.",
+  "featured_image": "https://images.pexels.com/photos/6863244/pexels-photo-6863244.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Incorporated Saskatoon business owner comparing T4 salary and dividend compensation strategies.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T18:00:00Z",
+  "updated_at": "2026-12-18T18:00:00Z",
+  "content": "Once a Saskatchewan business incorporates and qualifies for the **10% combined small business corporate tax rate** (up to $500,000 of active business income), one of the biggest ongoing owner decisions is how to withdraw personal income: **T4 Salary**, **Dividends**, or a **Hybrid Mix**.\n\n**Quick Answer:** Paying a **T4 Salary** is tax-deductible to your Saskatchewan corporation, builds **18% RRSP contribution room**, and contributes to **CPP and CPP2** (both employee and employer shares, though >40% voting shareholders are typically EI-exempt). Paying **Non-Eligible Dividends** requires no monthly payroll remittances or CPP2, but is paid from after-tax corporate profits and generates **zero RRSP room**. Many Saskatchewan CPAs recommend a **hybrid base salary + top-up dividend** strategy tailored to your personal cash flow.\n\n| Compensation Factor | T4 Salary (Payroll) | Non-Eligible Dividends (T5) |\n| :--- | :--- | :--- |\n| **Corporate Tax Treatment** | Deductible business expense | Paid from after-tax corporate retained earnings |\n| **RRSP Contribution Room** | Generates 18% earned-income RRSP room | **Zero RRSP room** generated |\n| **CPP & CPP2 Cost** | Mandatory employee + employer match (up to $85K YAMPE) | **Zero CPP/CPP2** contributions |\n| **CRA Filings Required** | Monthly PD7A remittances (15th) + T4 slips | Board dividend resolution + T5 slips (last day of Feb) |\n\n## Clean Bookkeeping Makes Year-End Compensation Planning Easy\n\nWhether your appointed CPA recommends salary, dividends, or clearing a [Section 15(2) shareholder loan](/blogs/saskatchewan-shareholder-loan-section-15-2-salary-vs-dividend), accurate [monthly bookkeeping in Saskatoon](/bookkeeping-saskatoon) ensures payroll remittances, dividend draws, and [T2 corporate tax working papers](/corporate-tax-t2-saskatoon) stay reconciled all year.\n\n- [Book a free 30-minute consultation](/booking) with Patrick Vachon (`1 (306) 960-0091`).\n\n*Professional Scope Note: Vici SaskStartupSolutions provides monthly bookkeeping, payroll remittance administration, and GIFI working papers for your CPA. We are not a CPA firm or law firm and do not provide personalized tax structuring opinions.*\n",
+  "faqs": [
+    {
+      "q": "Is it better to take salary or dividends from a Saskatchewan corporation in 2026?",
+      "a": "Salary builds RRSP room and CPP/CPP2 benefits and is deductible to the corporation, whereas dividends avoid CPP/CPP2 and monthly payroll remittances but create zero RRSP room. Many CPAs recommend a hybrid mix based on your personal cash needs."
+    },
+    {
+      "q": "Do incorporated business owners pay EI on salary in Saskatchewan?",
+      "a": "Generally no\u2014shareholders who control more than 40% of the corporation's voting shares are typically exempt from Employment Insurance (EI) premiums on their T4 salary."
+    },
+    {
+      "q": "Do dividends generate RRSP contribution room in Canada?",
+      "a": "No. Only 'earned income' such as T4 salary or net sole proprietorship income generates 18% RRSP contribution room; dividends do not."
+    }
+  ]
+});
+
+STATIC_BLOG_POSTS.push({
+  "id": "post-56",
+  "slug": "saskatchewan-business-vehicle-deduction-2026-class-10-1-lease-limit",
+  "title": "Business Vehicle Deductions in Saskatchewan (2026): Class 10 vs. 10.1, $39K Cap & Lease Limits",
+  "seo_title": "2026 Business Vehicle Tax Limits Saskatchewan | Class 10.1 & Lease | Vici",
+  "seo_description": "2026 CRA business vehicle limits for Saskatchewan owners: $39,000 Class 10.1 purchase cap, $1,100/mo lease limit, $350/mo interest cap & $0.73/km mileage rate.",
+  "featured_image": "https://images.pexels.com/photos/3807386/pexels-photo-3807386.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Saskatoon business owner tracking vehicle mileage and 2026 CRA Class 10.1 deduction limits.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T18:00:00Z",
+  "updated_at": "2026-12-18T18:00:00Z",
+  "content": "Motor vehicle deductions are one of the most heavily audited items for Saskatoon contractors, realtors, and small corporations. For the **2026 tax year**, the Canada Revenue Agency (CRA) enforces updated capital cost ceilings, monthly lease limits, and per-kilometer mileage rates.\n\n**Quick Answer:** For 2026, the CRA **Class 10.1** passenger vehicle capital cost ceiling is **$39,000** (before GST and SK PST) with a **30%** declining-balance CCA rate. For new 2026 leases, the maximum deductible lease cost is **$1,100 per month** (before tax), and the maximum loan interest deduction is **$350 per month**. If reimbursing personal vehicle use, the 2026 tax-exempt CRA mileage allowance is **$0.73/km** for the first 5,000 km and **$0.67/km** thereafter.\n\n| 2026 CRA Vehicle Rule | 2026 Limit (Before Tax) | Key Bookkeeping Note |\n| :--- | :--- | :--- |\n| **Class 10.1 Purchase Cap** | **$39,000** (30% CCA rate) | Each Class 10.1 passenger vehicle sits in its own separate CCA class |\n| **Class 10 Commercial Vehicles** | No upper $39K cap (30% CCA) | Applies to qualifying cargo vans, heavy pickups, and commercial trucks |\n| **Monthly Lease Limit** | **$1,100 / month** | New leases starting on/after Jan 1, 2026; prorated if MSRP exceeds cap |\n| **Loan Interest Ceiling** | **$350 / month** | Applies to financing passenger vehicles |\n| **Tax-Exempt Mileage Rate** | **$0.73/km** (first 5K), **$0.67/km** after | Requires contemporaneous CRA trip logbook |\n\n## Mileage Logbooks & 6% SK PST Treatment\n\nRegardless of whether your vehicle is owned corporately or personally, always maintain a digital mileage logbook (date, destination, business purpose, odometer/km) for **6 years** under [CRA IC78-10R5](/blogs/saskatchewan-digital-receipts-bookkeeping-records-cra-ic78-10r5). Track fuel, SGI insurance, and repair receipts cleanly via [monthly bookkeeping in Saskatoon](/bookkeeping-saskatoon).\n\n- [Book a free 30-minute consultation](/booking) with Patrick Vachon (`1 (306) 960-0091`).\n\n*Professional Scope Note: Vici SaskStartupSolutions provides monthly bookkeeping, vehicle log tracking, and T2 working-paper preparation. We are not a CPA firm or law firm.*\n",
+  "faqs": [
+    {
+      "q": "What is the 2026 CRA Class 10.1 passenger vehicle limit in Canada?",
+      "a": "For 2026, the CRA Class 10.1 capital cost ceiling for passenger vehicles is $39,000 (before GST and Saskatchewan PST), depreciated at a 30% declining-balance CCA rate."
+    },
+    {
+      "q": "What is the 2026 CRA maximum monthly car lease deduction?",
+      "a": "For passenger vehicle leases entered into on or after January 1, 2026, the CRA maximum deductible lease cost is $1,100 per month before GST and PST."
+    },
+    {
+      "q": "Do I need a mileage logbook if my corporation owns the vehicle?",
+      "a": "Yes. The CRA requires a contemporaneous mileage logbook to substantiate the business-use percentage and calculate any personal standby charge or operating benefit."
+    }
+  ]
+});
+
+STATIC_BLOG_POSTS.push({
+  "id": "post-57",
+  "slug": "saskatchewan-wcb-employer-registration-30-day-feb-28-eps-guide",
+  "title": "Saskatchewan WCB Employer Registration: 30-Day Rule, Mandatory Industries & Feb 28 EPS",
+  "seo_title": "WCB Registration Saskatchewan | 30-Day Rule & Feb 28 EPS | Vici",
+  "seo_description": "Complete guide to Saskatchewan WCB employer registration: mandatory industries, 30-day registration deadline, 5% late penalties & Feb 28 Employer Payroll Statement.",
+  "featured_image": "https://images.pexels.com/photos/3760067/pexels-photo-3760067.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Saskatoon employer completing Saskatchewan WCB registration and annual Employer Payroll Statement.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T18:00:00Z",
+  "updated_at": "2026-12-18T18:00:00Z",
+  "content": "If your Saskatoon business operates in construction, trades, retail, hospitality, manufacturing, transportation, or professional services and hires workers (full-time, part-time, casual, or uninsured subcontractors), registration with the **Saskatchewan Workers' Compensation Board (WCB)** is mandatory under *The Workers' Compensation Act, 2013*.\n\n**Quick Answer:** Under Saskatchewan WCB rules, employers in mandatory industries must register within **30 days** of starting operations or hiring workers\u2014late registration triggers a **5% annual premium penalty**. Every registered employer must also file an **Employer's Payroll Statement (EPS)** annually by **February 28** (even if you had $0 payroll), or face a **5% penalty every 30 days late** (up to 15%).\n\n| WCB Compliance Milestone | Statutory Deadline | Late Penalty / Consequence |\n| :--- | :--- | :--- |\n| **Initial Employer Registration** | Within **30 days** of hiring / starting | **5% penalty** on unpaid premiums for each overdue year |\n| **Employer's Payroll Statement (EPS)** | **February 28** annually | **5% penalty per 30 days late** (up to 15%) + arbitrary estimate |\n| **Subcontractor Clearance Letters** | Before releasing progress/final payments | General contractor liable for sub-trade's unpaid WCB premiums |\n\n## Aligning WCB, CRA Payroll & Bookkeeping\n\nCoordinate your annual February 28 EPS reporting with your T4 Summary ([Monday, March 1, 2027 for 2026 T4s](/blogs/saskatchewan-payroll-pd7a-late-penalties-t4-deadline-2027)) and pull WCB Clearance Letters before paying contractors ([Saskatchewan Construction & Trades Bookkeeping](/blogs/saskatchewan-trades-construction-pst-wcb-t5018-bookkeeping-guide)). Explore [monthly bookkeeping services in Saskatoon](/bookkeeping-saskatoon) or [book a free 30-minute consultation](/booking).\n\n*Professional Scope Note: Vici SaskStartupSolutions provides WCB payroll reconciliation and bookkeeping administration. We are not a CPA firm or law firm.*\n",
+  "faqs": [
+    {
+      "q": "How long do I have to register with Saskatchewan WCB after hiring staff?",
+      "a": "Employers in mandatory Saskatchewan industries must register with the WCB within 30 days of beginning operations or hiring workers (including casual or uninsured contract labour)."
+    },
+    {
+      "q": "When is the Saskatchewan WCB Employer's Payroll Statement (EPS) due?",
+      "a": "Every registered Saskatchewan employer must submit their Employer's Payroll Statement (EPS) by February 28 each year, even if they had zero payroll during the year."
+    },
+    {
+      "q": "What is the penalty for filing a Saskatchewan WCB payroll statement late?",
+      "a": "Late EPS filings trigger a penalty of 5% of the prior year's actual premium for every 30 days the statement is overdue (up to a 15% maximum), and the WCB may estimate your payroll arbitrarily."
+    }
+  ]
+});
+
+STATIC_BLOG_POSTS.push({
+  "id": "post-58",
+  "slug": "saskatchewan-sinp-entrepreneur-saskatoon-business-setup-bookkeeping",
+  "title": "Starting a Business in Saskatoon as an SINP Entrepreneur: Setup, ISC & Bookkeeping Guide",
+  "seo_title": "SINP Entrepreneur Business Setup Saskatoon | ISC & Bookkeeping | Vici",
+  "seo_description": "Administrative business setup & bookkeeping for SINP Entrepreneur founders in Saskatoon ($300K threshold, ISC incorporation, CRA BN9 & bilingual EN/FR/RU/HY support).",
+  "featured_image": "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Newcomer entrepreneur in Saskatoon reviewing business incorporation and bookkeeping setup with Patrick Vachon.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T18:00:00Z",
+  "updated_at": "2026-12-18T18:00:00Z",
+  "content": "Saskatoon welcomes international founders establishing or acquiring local businesses under the **Saskatchewan Immigrant Nominee Program (SINP) Entrepreneur Category**. Once you arrive in Saskatoon to execute your Business Performance Agreement, clean provincial corporate registration and audit-ready monthly bookkeeping are essential from day one.\n\n**Quick Answer:** For businesses established in Saskatoon (or Regina) under the SINP Entrepreneur stream, program thresholds include a **$300,000 CAD minimum equity investment** ($200,000 outside Saskatoon/Regina), **$500,000 minimum verified net worth**, **at least 33.33% ownership** (unless investing $1M+), and creating **at least 2 jobs** for Canadian citizens or permanent residents for new startups. Vici SaskStartupSolutions supports newcomer founders in **English, French, Russian, and Armenian** with ISC incorporation, City of Saskatoon licensing, CRA tax accounts, and monthly bookkeeping.\n\n| Saskatoon Setup Step | Statutory / Program Requirement | How Vici Supports Newcomers |\n| :--- | :--- | :--- |\n| **1. Incorporate with ISC (SBCA 2021)** | $255 numbered / $305 named; 0% Canadian director residency | Electronic Form 1\u20133 filings & minute book organization |\n| **2. City of Saskatoon Business Licence** | $135 new application ($95 annual renewal) | Municipal zoning & entity alignment |\n| **3. CRA & SETS Tax Accounts** | 9-digit BN (`RC`, `RT`, `RP`) + 6% SK PST Vendor's Licence | Clean registration & monthly remittance tracking |\n| **4. Audit-Ready Bookkeeping** | Track $300K capital deployed, payroll for 2+ staff & 6-yr receipts | QBO/Xero/Dext monthly books in EN, FR, RU & HY |\n\n## Multilingual Business Administration in Saskatoon\n\nLed by Patrick Vachon (fluent in English and French, supported by bilingual capability in Russian and Armenian at 539 Avenue I N, Saskatoon), our [Multilingual Newcomer Business Setup](/multilingual-newcomer-business-saskatoon) service helps new Canadians avoid costly administrative errors. Explore [incorporate a business in Saskatoon](/incorporate-saskatoon) or [book a free 30-minute consultation](/booking) (`1 (306) 960-0091`).\n\n*Strict Professional Scope Note: Vici SaskStartupSolutions provides corporate registry administration and bookkeeping services only. We are NOT a law firm, NOT a CPA firm, and NOT licensed immigration consultants (RCIC); always work with a licensed Saskatchewan immigration lawyer or RCIC for SINP applications and legal advice.*\n",
+  "faqs": [
+    {
+      "q": "What is the minimum SINP Entrepreneur investment in Saskatoon?",
+      "a": "In Saskatoon and Regina, the SINP Entrepreneur minimum personal equity investment is $300,000 CAD (with at least $500,000 CAD verified net worth, 33.33% ownership unless investing $1M+, and 2 jobs created for Canadians/PRs in new startups)."
+    },
+    {
+      "q": "Can a newcomer on a work permit incorporate a business in Saskatchewan?",
+      "a": "Yes. Under Saskatchewan's The Business Corporations Act, 2021, there is zero Canadian-resident director requirement, though you should confirm work-permit conditions with your licensed immigration lawyer or RCIC."
+    },
+    {
+      "q": "Does Vici SaskStartupSolutions support newcomer founders in French, Russian, or Armenian?",
+      "a": "Yes. Patrick Vachon is fluent in English and French, supported by bilingual capability in Russian and Armenian at our Saskatoon office."
+    }
+  ]
+});
 
 
 export const BLOG_POSTS_BY_SLUG = Object.fromEntries(STATIC_BLOG_POSTS.map(p => [p.slug, p]));

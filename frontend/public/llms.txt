@@ -8,7 +8,7 @@ Hours: Mon-Sun 8:00 AM - 8:00 PM CST
 Languages: English, French, Russian, Armenian
 Nature of Practice: Independent business administration, bookkeeping, and Saskatchewan ISC corporate registry services. Strictly NOT a Chartered Professional Accountant (CPA) public accounting firm and NOT a law firm. Coordinates with client-appointed CPAs (e.g., CSRS 4200 compilations) and lawyers.
 Canonical Sitemap: https://saskstartupsolutions.ca/sitemap.xml
-Total Canonical URLs: 72
+Total Canonical URLs: 76
 
 ## Core Service & Information Pages (18)
 - https://saskstartupsolutions.ca
@@ -30,7 +30,7 @@ Total Canonical URLs: 72
 - https://saskstartupsolutions.ca/sitemap
 - https://saskstartupsolutions.ca/digital-growth-partner
 
-## Statutory Business & Tax Guides (54)
+## Statutory Business & Tax Guides (58)
 - https://saskstartupsolutions.ca/blogs/small-business-bookkeeping-saskatoon
 - https://saskstartupsolutions.ca/blogs/t2-corporate-tax-filing-saskatchewan
 - https://saskstartupsolutions.ca/blogs/saskatchewan-business-registration-isc-annual-returns
@@ -85,3 +85,7 @@ Total Canonical URLs: 72
 - https://saskstartupsolutions.ca/blogs/saskatchewan-shareholder-loan-section-15-2-salary-vs-dividend
 - https://saskstartupsolutions.ca/blogs/saskatchewan-payroll-pd7a-late-penalties-t4-deadline-2027
 - https://saskstartupsolutions.ca/blogs/saskatchewan-home-office-deduction-t2125-vs-corporation-rent
+- https://saskstartupsolutions.ca/blogs/saskatchewan-salary-vs-dividend-2026-ccpc-cpp2-rrsp-guide
+- https://saskstartupsolutions.ca/blogs/saskatchewan-business-vehicle-deduction-2026-class-10-1-lease-limit
+- https://saskstartupsolutions.ca/blogs/saskatchewan-wcb-employer-registration-30-day-feb-28-eps-guide
+- https://saskstartupsolutions.ca/blogs/saskatchewan-sinp-entrepreneur-saskatoon-business-setup-bookkeeping

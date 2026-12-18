@@ -879,5 +879,61 @@ export const BLOG_FAQS = {
         "q": "Should I claim CCA depreciation on my home office?",
         "a": "Generally no\u2014tax advisors strongly warn against claiming Capital Cost Allowance (CCA) on your personal home because doing so can jeopardize your tax-free Principal Residence Exemption upon sale."
     }
+],
+  "saskatchewan-salary-vs-dividend-2026-ccpc-cpp2-rrsp-guide": [
+    {
+        "q": "Is it better to take salary or dividends from a Saskatchewan corporation in 2026?",
+        "a": "Salary builds RRSP room and CPP/CPP2 benefits and is deductible to the corporation, whereas dividends avoid CPP/CPP2 and monthly payroll remittances but create zero RRSP room. Many CPAs recommend a hybrid mix based on your personal cash needs."
+    },
+    {
+        "q": "Do incorporated business owners pay EI on salary in Saskatchewan?",
+        "a": "Generally no\u2014shareholders who control more than 40% of the corporation's voting shares are typically exempt from Employment Insurance (EI) premiums on their T4 salary."
+    },
+    {
+        "q": "Do dividends generate RRSP contribution room in Canada?",
+        "a": "No. Only 'earned income' such as T4 salary or net sole proprietorship income generates 18% RRSP contribution room; dividends do not."
+    }
+],
+  "saskatchewan-business-vehicle-deduction-2026-class-10-1-lease-limit": [
+    {
+        "q": "What is the 2026 CRA Class 10.1 passenger vehicle limit in Canada?",
+        "a": "For 2026, the CRA Class 10.1 capital cost ceiling for passenger vehicles is $39,000 (before GST and Saskatchewan PST), depreciated at a 30% declining-balance CCA rate."
+    },
+    {
+        "q": "What is the 2026 CRA maximum monthly car lease deduction?",
+        "a": "For passenger vehicle leases entered into on or after January 1, 2026, the CRA maximum deductible lease cost is $1,100 per month before GST and PST."
+    },
+    {
+        "q": "Do I need a mileage logbook if my corporation owns the vehicle?",
+        "a": "Yes. The CRA requires a contemporaneous mileage logbook to substantiate the business-use percentage and calculate any personal standby charge or operating benefit."
+    }
+],
+  "saskatchewan-wcb-employer-registration-30-day-feb-28-eps-guide": [
+    {
+        "q": "How long do I have to register with Saskatchewan WCB after hiring staff?",
+        "a": "Employers in mandatory Saskatchewan industries must register with the WCB within 30 days of beginning operations or hiring workers (including casual or uninsured contract labour)."
+    },
+    {
+        "q": "When is the Saskatchewan WCB Employer's Payroll Statement (EPS) due?",
+        "a": "Every registered Saskatchewan employer must submit their Employer's Payroll Statement (EPS) by February 28 each year, even if they had zero payroll during the year."
+    },
+    {
+        "q": "What is the penalty for filing a Saskatchewan WCB payroll statement late?",
+        "a": "Late EPS filings trigger a penalty of 5% of the prior year's actual premium for every 30 days the statement is overdue (up to a 15% maximum), and the WCB may estimate your payroll arbitrarily."
+    }
+],
+  "saskatchewan-sinp-entrepreneur-saskatoon-business-setup-bookkeeping": [
+    {
+        "q": "What is the minimum SINP Entrepreneur investment in Saskatoon?",
+        "a": "In Saskatoon and Regina, the SINP Entrepreneur minimum personal equity investment is $300,000 CAD (with at least $500,000 CAD verified net worth, 33.33% ownership unless investing $1M+, and 2 jobs created for Canadians/PRs in new startups)."
+    },
+    {
+        "q": "Can a newcomer on a work permit incorporate a business in Saskatchewan?",
+        "a": "Yes. Under Saskatchewan's The Business Corporations Act, 2021, there is zero Canadian-resident director requirement, though you should confirm work-permit conditions with your licensed immigration lawyer or RCIC."
+    },
+    {
+        "q": "Does Vici SaskStartupSolutions support newcomer founders in French, Russian, or Armenian?",
+        "a": "Yes. Patrick Vachon is fluent in English and French, supported by bilingual capability in Russian and Armenian at our Saskatoon office."
+    }
 ]
 };
