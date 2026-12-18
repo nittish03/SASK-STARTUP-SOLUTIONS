@@ -823,5 +823,61 @@ export const BLOG_FAQS = {
         "q": "Does incorporating a charitable non-profit in Saskatchewan let us issue tax receipts?",
         "a": "No. Provincial incorporation through ISC creates the legal entity, while official charitable tax-receipting requires separate Registered Charity approval from the Canada Revenue Agency (CRA)."
     }
+],
+  "saskatchewan-provincial-vs-federal-incorporation-sbca-cbca-2026": [
+    {
+        "q": "Is it better to incorporate provincially in Saskatchewan or federally in Canada?",
+        "a": "For businesses operating primarily in Saskatchewan, provincial SBCA incorporation ($255 numbered / $305 named) avoids dual annual returns and extra-provincial fees, and imposes zero Canadian director residency requirements."
+    },
+    {
+        "q": "If I incorporate federally (CBCA), do I still have to register in Saskatchewan?",
+        "a": "Yes. A federal corporation carrying on business in Saskatchewan must complete extra-provincial registration with ISC ($255 registration plus $50 name reservation if named) and file annual returns in both jurisdictions."
+    },
+    {
+        "q": "What is the director residency difference between Saskatchewan SBCA and federal CBCA?",
+        "a": "Saskatchewan's SBCA 2021 requires 0% Canadian-resident directors, whereas the federal CBCA requires at least 25% of directors to be resident Canadians."
+    }
+],
+  "saskatchewan-shareholder-loan-section-15-2-salary-vs-dividend": [
+    {
+        "q": "How long do I have to repay a shareholder loan in a Canadian corporation?",
+        "a": "Under Subsection 15(2.6) of the Income Tax Act, a shareholder loan must be repaid in full within one year from the end of the corporation's taxation year in which the loan was advanced to avoid personal income inclusion."
+    },
+    {
+        "q": "Can I repay a shareholder loan before the deadline and borrow it back the next day?",
+        "a": "No. Under Subsection 15(2.11) anti-avoidance rules, the CRA disregards temporary repayments that are part of a 'series of loans and repayments' and includes the loan in personal income."
+    },
+    {
+        "q": "What is the CRA Subsection 80.4 deemed interest benefit on shareholder loans?",
+        "a": "If a shareholder loan is interest-free or below the CRA prescribed rate (3% through mid-2026), the shareholder must report a taxable deemed interest benefit on their personal return even if the principal is repaid within one year."
+    }
+],
+  "saskatchewan-payroll-pd7a-late-penalties-t4-deadline-2027": [
+    {
+        "q": "When are CRA monthly payroll source deductions due in Saskatchewan?",
+        "a": "For regular remitters, CRA payroll source deductions (income tax, CPP/CPP2, and EI) are due on or before the 15th day of the month following the month wages were paid."
+    },
+    {
+        "q": "What are the CRA late payroll remittance penalties?",
+        "a": "CRA graduated late penalties are 3% (1-3 days late), 5% (4-5 days), 7% (6-7 days), 10% (more than 7 days late or unremitted), and up to 20% for repeat knowing/gross negligence failures."
+    },
+    {
+        "q": "When are 2026 T4 slips due in Canada?",
+        "a": "Because February 28, 2027 is a Sunday, 2026 T4 slips and the T4 Summary are due on the next business day: Monday, March 1, 2027."
+    }
+],
+  "saskatchewan-home-office-deduction-t2125-vs-corporation-rent": [
+    {
+        "q": "Can home office expenses create a business loss on CRA Form T2125?",
+        "a": "No. Business-use-of-home expenses on Form T2125 cannot create or increase a business loss; any excess amount is carried forward to future profitable years."
+    },
+    {
+        "q": "How does an incorporated business owner claim home office expenses in Saskatchewan?",
+        "a": "Incorporated owners cannot use Form T2125. Instead, the corporation can either reimburse a documented square-footage share of actual household expenses tax-free or pay Fair Market Value rent under a lease (reported on Form T776)."
+    },
+    {
+        "q": "Should I claim CCA depreciation on my home office?",
+        "a": "Generally no\u2014tax advisors strongly warn against claiming Capital Cost Allowance (CCA) on your personal home because doing so can jeopardize your tax-free Principal Residence Exemption upon sale."
+    }
 ]
 };

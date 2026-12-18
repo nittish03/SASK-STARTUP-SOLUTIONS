@@ -1327,6 +1327,117 @@ STATIC_BLOG_POSTS.push({
     }
   ]
 });
+STATIC_BLOG_POSTS.push({
+  "id": "post-51",
+  "slug": "saskatchewan-provincial-vs-federal-incorporation-sbca-cbca-2026",
+  "title": "Saskatchewan Provincial vs. Federal Incorporation (SBCA vs. CBCA): 2026 Cost & Residency Guide",
+  "seo_title": "Provincial vs Federal Incorporation Saskatchewan | SBCA vs CBCA | Vici",
+  "seo_description": "Compare Saskatchewan SBCA ($255-$305, 0% residency) vs Federal CBCA ($200 + $255/$305 SK extra-provincial, 25% Canadian director rule) before incorporating in 2026.",
+  "featured_image": "https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Saskatoon business founder comparing Saskatchewan provincial SBCA vs federal CBCA incorporation rules.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T16:00:00Z",
+  "updated_at": "2026-12-18T16:00:00Z",
+  "content": "One of the most searched questions from Saskatoon founders preparing to **[incorporate a business in Saskatchewan](/incorporate-saskatoon)** is whether to incorporate provincially under **Saskatchewan's *The Business Corporations Act, 2021 (SBCA)*** or federally under the ***Canada Business Corporations Act (CBCA)***.\n\n**Quick Answer:** If your operations are primarily in Saskatchewan, **provincial SBCA incorporation ($255 numbered / $305 named via ISC)** is simpler and avoids double filings\u2014and Saskatchewan has **zero Canadian-resident director requirements**. Federal CBCA incorporation costs **$200** federally, requires at least **25% resident Canadian directors**, and still requires **$255\u2013$305** in **extra-provincial registration with ISC** to carry on business in Saskatchewan, plus dual annual returns.\n\n| Comparison Factor | Saskatchewan Provincial (SBCA 2021) | Federal Incorporation (CBCA) |\n| :--- | :--- | :--- |\n| **Gov Incorporation Fee** | $255 numbered / $305 named (ISC) | $200 federal + $255\u2013$305 SK extra-provincial |\n| **Director Residency** | **0% Canadian residency required** | **25% resident Canadians required** (1 if 1\u20132 directors) |\n| **Name Protection** | Protected within Saskatchewan | Canada-wide name approval (subject to trademarks) |\n| **Annual Returns** | Single $60/yr ISC annual return ($110 late) | Both Federal annual return + $60/yr SK ISC return |\n| **Best For** | Saskatoon & SK local businesses, non-resident founders | Multi-province national brands operating across Canada |\n\n## Why Federal Incorporation Still Requires Saskatchewan ISC Registration\n\nMany founders incorporate federally assuming it covers all provinces automatically. Under Saskatchewan law, a federal corporation carrying on business in Saskatchewan must still register **extra-provincially with ISC** (`$255` registration + `$50` name reservation if applicable = `$305`), maintain a Saskatchewan physical Registered Office (or Power of Attorney), and file annual returns with both Corporations Canada and ISC.\n\n- Compare full options on [incorporate a business in Saskatoon](/incorporate-saskatoon) or read [Named vs. Numbered Company Costs ($255 vs. $305)](/blogs/named-vs-numbered-company-saskatchewan-incorporation-cost).\n- [Book a free 30-minute consultation](/booking) with Patrick Vachon (`1 (306) 960-0091`).\n\n*Professional Scope Note: Vici SaskStartupSolutions provides administrative ISC incorporation and registry filings. We are not a law firm or CPA firm.*\n",
+  "faqs": [
+    {
+      "q": "Is it better to incorporate provincially in Saskatchewan or federally in Canada?",
+      "a": "For businesses operating primarily in Saskatchewan, provincial SBCA incorporation ($255 numbered / $305 named) avoids dual annual returns and extra-provincial fees, and imposes zero Canadian director residency requirements."
+    },
+    {
+      "q": "If I incorporate federally (CBCA), do I still have to register in Saskatchewan?",
+      "a": "Yes. A federal corporation carrying on business in Saskatchewan must complete extra-provincial registration with ISC ($255 registration plus $50 name reservation if named) and file annual returns in both jurisdictions."
+    },
+    {
+      "q": "What is the director residency difference between Saskatchewan SBCA and federal CBCA?",
+      "a": "Saskatchewan's SBCA 2021 requires 0% Canadian-resident directors, whereas the federal CBCA requires at least 25% of directors to be resident Canadians."
+    }
+  ]
+});
+
+STATIC_BLOG_POSTS.push({
+  "id": "post-52",
+  "slug": "saskatchewan-shareholder-loan-section-15-2-salary-vs-dividend",
+  "title": "Shareholder Loans in Saskatchewan Corporations: CRA Section 15(2), Salary vs. Dividend",
+  "seo_title": "CRA Shareholder Loan Section 15(2) | Salary vs Dividend SK | Vici",
+  "seo_description": "Avoid punitive CRA Section 15(2) shareholder loan taxes in your Saskatchewan corporation: 1-year repayment window, Subsection 80.4 deemed interest & salary vs dividend.",
+  "featured_image": "https://images.pexels.com/photos/6863515/pexels-photo-6863515.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Incorporated Saskatoon business owner reviewing shareholder loan ledger and dividend resolutions.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T16:00:00Z",
+  "updated_at": "2026-12-18T16:00:00Z",
+  "content": "When incorporated Saskatoon business owners withdraw cash from their corporate bank account for personal use without running payroll or declaring formal dividends, those draws accumulate as a debit balance in the **Shareholder Loan Account**. Left unmanaged, **Subsection 15(2) of the *Income Tax Act*** triggers severe personal tax penalties.\n\n**Quick Answer:** Under CRA Subsection 15(2), any funds borrowed from your Saskatchewan corporation must be included in your personal taxable income unless repaid in full within **one year after the end of the corporate tax year** in which the loan was made (Subsection 15(2.6)). Even if repaid on time, interest-free shareholder loans trigger a **Subsection 80.4 deemed interest taxable benefit** at the CRA prescribed rate (3% through mid-2026), and \"re-borrowing\" right after year-end violates Subsection 15(2.11) anti-avoidance rules.\n\n| Clearing Method | Corporate Tax Deductibility | Personal Tax & Payroll Impact | Key Compliance Requirement |\n| :--- | :--- | :--- | :--- |\n| **Declare a Dividend** | Not deductible (paid from after-tax profit) | Personal dividend tax credit; no CPP or RRSP room | Formal Board resolution + T5 slip by last day of February |\n| **Declare Salary / Bonus** | Deductible to the corporation | Personal marginal tax + CPP; creates RRSP room | Must remit CRA payroll source deductions (PD7A) |\n| **Cash Repayment** | N/A | Clears debit loan balance | Cannot be part of a \"series of loans and repayments\" (15(2.11)) |\n\n## Why Monthly Shareholder Loan Tracking Matters\n\nYou cannot retroactively rewrite personal draws at year-end without contemporaneous bookkeeping and proper corporate resolutions. Clean [monthly bookkeeping in Saskatoon](/bookkeeping-saskatoon) separates legitimate business reimbursements from personal draws every month so your appointed CPA can plan dividends vs. salary cleanly before your [T2 corporate tax filing](/corporate-tax-t2-saskatoon) deadline.\n\n- [Book a free 30-minute consultation](/booking) with Patrick Vachon (`1 (306) 960-0091`).\n\n*Professional Scope Note: Vici SaskStartupSolutions tracks shareholder loan ledgers and prepares compilation-ready working papers for your CPA. We are not a CPA firm or law firm and do not provide formal tax opinions.*\n",
+  "faqs": [
+    {
+      "q": "How long do I have to repay a shareholder loan in a Canadian corporation?",
+      "a": "Under Subsection 15(2.6) of the Income Tax Act, a shareholder loan must be repaid in full within one year from the end of the corporation's taxation year in which the loan was advanced to avoid personal income inclusion."
+    },
+    {
+      "q": "Can I repay a shareholder loan before the deadline and borrow it back the next day?",
+      "a": "No. Under Subsection 15(2.11) anti-avoidance rules, the CRA disregards temporary repayments that are part of a 'series of loans and repayments' and includes the loan in personal income."
+    },
+    {
+      "q": "What is the CRA Subsection 80.4 deemed interest benefit on shareholder loans?",
+      "a": "If a shareholder loan is interest-free or below the CRA prescribed rate (3% through mid-2026), the shareholder must report a taxable deemed interest benefit on their personal return even if the principal is repaid within one year."
+    }
+  ]
+});
+
+STATIC_BLOG_POSTS.push({
+  "id": "post-53",
+  "slug": "saskatchewan-payroll-pd7a-late-penalties-t4-deadline-2027",
+  "title": "Saskatchewan Payroll Remittances (PD7A): 15th Deadline, CRA Penalties & 2026 T4 Due Date",
+  "seo_title": "CRA Payroll PD7A Penalties & 2026 T4 Deadline Saskatchewan | Vici",
+  "seo_description": "Avoid 3%-10% CRA PD7A payroll penalties in Saskatoon: 15th-of-month remittance rules, graduated late penalty rates & Monday March 1, 2027 T4 filing deadline.",
+  "featured_image": "https://images.pexels.com/photos/6693661/pexels-photo-6693661.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Saskatoon employer reviewing monthly CRA PD7A payroll source deductions and T4 schedules.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T16:00:00Z",
+  "updated_at": "2026-12-18T16:00:00Z",
+  "content": "For Saskatoon employers running T4 payroll, CRA source deduction deadlines are some of the strictest compliance dates in Canadian tax administration. Missing your monthly **PD7A** remittance by even 24 hours triggers immediate percentage penalties.\n\n**Quick Answer:** For regular remitters in Saskatchewan, monthly CRA payroll source deductions (income tax, Base CPP, CPP2, and EI) are due on or before the **15th day of the following month**. Late remittances over $500 trigger immediate CRA penalties starting at **3% (1\u20133 days late)**, **5% (4\u20135 days)**, **7% (6\u20137 days)**, and **10% (8+ days)**\u2014up to **20%** for repeat failures. For the 2026 tax year, because February 28, 2027 falls on a Sunday, **2026 T4 slips and Summary are due Monday, March 1, 2027**.\n\n| Days Late (CRA Payroll PD7A) | Penalty Rate | Practical Example on $5,000 Remittance |\n| :--- | :---: | :--- |\n| **1 to 3 days late** | **3%** | $150 penalty + daily compound interest |\n| **4 or 5 days late** | **5%** | $250 penalty + daily compound interest |\n| **6 or 7 days late** | **7%** | $350 penalty + daily compound interest |\n| **More than 7 days late** | **10%** | $500 penalty + daily compound interest |\n| **Repeat knowing/negligent failure** | **20%** | $1,000 penalty + daily compound interest |\n\n## Keeping 2026 Payroll, CPP2 & WCB Aligned\n\nPair your monthly payroll tracking with our [2026 Saskatchewan Payroll, CPP2, EI & Mileage Guide](/blogs/saskatchewan-2026-payroll-cpp2-ei-mileage-rates-guide) and [monthly bookkeeping services in Saskatoon](/bookkeeping-saskatoon) so `RP0001` remittances and February T4 / WCB returns always balance to zero variance.\n\n- [Book a free 30-minute consultation](/booking) with Patrick Vachon (`1 (306) 960-0091`).\n\n*Professional Scope Note: Vici SaskStartupSolutions provides monthly bookkeeping and payroll remittance administration. We are not a CPA firm or law firm.*\n",
+  "faqs": [
+    {
+      "q": "When are CRA monthly payroll source deductions due in Saskatchewan?",
+      "a": "For regular remitters, CRA payroll source deductions (income tax, CPP/CPP2, and EI) are due on or before the 15th day of the month following the month wages were paid."
+    },
+    {
+      "q": "What are the CRA late payroll remittance penalties?",
+      "a": "CRA graduated late penalties are 3% (1-3 days late), 5% (4-5 days), 7% (6-7 days), 10% (more than 7 days late or unremitted), and up to 20% for repeat knowing/gross negligence failures."
+    },
+    {
+      "q": "When are 2026 T4 slips due in Canada?",
+      "a": "Because February 28, 2027 is a Sunday, 2026 T4 slips and the T4 Summary are due on the next business day: Monday, March 1, 2027."
+    }
+  ]
+});
+
+STATIC_BLOG_POSTS.push({
+  "id": "post-54",
+  "slug": "saskatchewan-home-office-deduction-t2125-vs-corporation-rent",
+  "title": "Home Office Expenses in Saskatchewan: Sole Proprietor (T2125) vs. Corporation Reimbursement",
+  "seo_title": "Home Office Tax Deduction Saskatchewan | T2125 vs Corporation | Vici",
+  "seo_description": "Claiming home office expenses in Saskatchewan: Form T2125 (>50% rule & no-net-loss carryforward) vs incorporated CCPC reimbursements & Principal Residence warning.",
+  "featured_image": "https://images.pexels.com/photos/4050315/pexels-photo-4050315.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Saskatoon entrepreneur working from a dedicated home office calculating square-footage tax deductions.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T16:00:00Z",
+  "updated_at": "2026-12-18T16:00:00Z",
+  "content": "Many Saskatoon consultants, tradespeople, and startup founders run operations from a home office. How you legally claim workspace costs with the Canada Revenue Agency (CRA) depends entirely on whether you operate as a **sole proprietor** or an **incorporated corporation**.\n\n**Quick Answer:** Sole proprietors claim prorated home office costs (rent or mortgage interest, utilities, property tax, home insurance) on **Form T2125 Part 7** if the space is their principal place of business (>50% of work) or used exclusively for business and regular client meetings\u2014though T2125 home office expenses **cannot create or increase a net business loss**. Incorporated owners cannot use T2125; instead, the corporation reimburses documented actual costs tax-free or pays Fair Market Value rent (reported on personal Form T776, **never claiming CCA** to protect your Principal Residence Exemption).\n\n| Dimension | Sole Proprietorship (Form T2125) | Incorporated Business (CCPC / T2) |\n| :--- | :--- | :--- |\n| **How Claimed** | Prorated % on Form T2125 Part 7 | Accountable corporate reimbursement or FMV lease |\n| **Shared Space Rule** | Multiply space % by `(Business Hours / 24)` | Dedicated workspace percentage recommended |\n| **Can It Create a Loss?** | **No** (unused amount carries forward) | Corporate expenses flow into corporate net income |\n| **CCA / Depreciation Warning** | Avoid claiming CCA on your home | **Never claim CCA on home** (protects Principal Residence Exemption) |\n\n## Keep Home Office Logs Clean in Your Books\n\nWhether you track T2125 deductions as a sole proprietor or prepare accountable corporate expense reimbursements, maintain square-footage floor measurements and utility/rent receipts for 6 years under CRA IC78-10R5. Explore [bookkeeping for consultants & freelancers](/blogs/bookkeeping-for-consultants-freelancers-saskatoon-t2125-vs-corp) or [small business bookkeeping in Saskatoon](/bookkeeping-saskatoon).\n\n- [Book a free 30-minute consultation](/booking) with Patrick Vachon (`1 (306) 960-0091`).\n\n*Professional Scope Note: Vici SaskStartupSolutions provides monthly bookkeeping and expense categorization. We are not a CPA firm or law firm.*\n",
+  "faqs": [
+    {
+      "q": "Can home office expenses create a business loss on CRA Form T2125?",
+      "a": "No. Business-use-of-home expenses on Form T2125 cannot create or increase a business loss; any excess amount is carried forward to future profitable years."
+    },
+    {
+      "q": "How does an incorporated business owner claim home office expenses in Saskatchewan?",
+      "a": "Incorporated owners cannot use Form T2125. Instead, the corporation can either reimburse a documented square-footage share of actual household expenses tax-free or pay Fair Market Value rent under a lease (reported on Form T776)."
+    },
+    {
+      "q": "Should I claim CCA depreciation on my home office?",
+      "a": "Generally no\u2014tax advisors strongly warn against claiming Capital Cost Allowance (CCA) on your personal home because doing so can jeopardize your tax-free Principal Residence Exemption upon sale."
+    }
+  ]
+});
 
 
 export const BLOG_POSTS_BY_SLUG = Object.fromEntries(STATIC_BLOG_POSTS.map(p => [p.slug, p]));
