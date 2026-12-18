@@ -1153,5 +1153,89 @@ STATIC_BLOG_POSTS.push({
     }
   ]
 });
+STATIC_BLOG_POSTS.push({
+  "id": "post-45",
+  "slug": "saskatchewan-trades-construction-pst-wcb-t5018-bookkeeping-guide",
+  "title": "Saskatchewan Construction & Trades Bookkeeping: 6% Real Property PST, WCB Clearances & T5018",
+  "seo_title": "Saskatchewan Construction Bookkeeping | 6% PST, WCB & T5018 | Vici",
+  "seo_description": "Practical bookkeeping guide for Saskatchewan contractors & trades: Information Bulletin PST-12 (6% real property PST), WCB clearance letters & CRA T5018 slips.",
+  "featured_image": "https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Saskatchewan construction contractor reviewing job costing, WCB clearances, and PST ledgers.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T12:00:00Z",
+  "updated_at": "2026-12-18T12:00:00Z",
+  "content": "Running a construction, renovation, plumbing, electrical, or landscaping trade business in Saskatoon involves stricter tax and payroll compliance than standard retail or consulting. Under **Saskatchewan Information Bulletin PST-12**, real property contractors must manage 6% Provincial Sales Tax on full contract charges alongside **Saskatchewan WCB Clearance Letters** and federal **CRA T5018** subcontractor reporting.\n\n**Quick Answer:** Under Saskatchewan PST-12, real property contractors are Licensed Vendors who buy construction materials PST-exempt (by quoting their SK PST Vendor's Licence) and charge **6% PST** (plus 5% GST) as a separate line item on the total customer contract price. Before paying subcontractors, obtain a **Saskatchewan WCB Clearance Letter**, and if over 50% of business income is from construction, file **CRA T5018 slips** for any subcontractor paid over **$500** in the reporting period (due 6 months after period end).\n\n| Compliance Rule | Authority | Threshold / Rate | Key Bookkeeping Requirement |\n| :--- | :--- | :--- | :--- |\n| **Real Property PST (PST-12)** | SK Ministry of Finance | 6% on total contract charge | Show PST separately on invoices; buy materials PST-exempt with vendor number |\n| **Subcontractor PST Rule** | SK Ministry of Finance | 0% if general contractor's PST # recorded | Record general contractor's PST Vendor Licence # on file |\n| **WCB Clearance Letters** | Saskatchewan WCB | Required before final/progress payouts | Request online clearance (`Cleared` vs. `Hold/Deemed`) to avoid unpaid premium liability |\n| **CRA T5018 Reporting** | Canada Revenue Agency | Subcontractors paid >$500/year | File within 6 months of reporting period end (June 30 for calendar year) |\n\n## 1. How 6% Saskatchewan PST Works for Real Property Contractors\n\nUnder **Information Bulletin PST-12**, contractors performing construction, repair, alteration, or improvement to real property operate as Licensed Vendors rather than end consumers:\n- **Purchasing Materials:** Quote your Saskatchewan PST Vendor's Licence number to lumberyards and supply houses so you purchase materials going into the contract PST-exempt (note: tools and equipment you keep for your own business remain subject to 6% PST).\n- **Invoicing Clients:** Charge **6% PST** on the full contract billing (materials, labour, trucking, overhead, and service charges) and show it on a separate invoice line alongside 5% GST.\n- **Hiring Subcontractors:** Subcontractors do not charge PST to a general contractor if they obtain and record the general contractor's valid PST Vendor's Licence number.\n\n## 2. WCB Clearance Letters & CRA T5018 Subcontractor Slips\n\n- **Protect Against Unpaid Sub-Trade Premiums:** Under Saskatchewan WCB rules, if a subcontractor has unpaid WCB premiums or is unregistered, the general contractor or project owner can be held liable. Always pull a **WCB Clearance Letter** before releasing progress or final payments.\n- **CRA T5018 Contract Payments:** If more than 50% of your revenue comes from construction activities, you must report cumulative payments over **$500** to Canadian subcontractors (excluding pure material purchases) on Form T5018 within 6 months after your reporting period ends.\n\n## Keep Your Trade Books Audit-Ready in Saskatoon\n\n- Explore our [small business bookkeeping Saskatoon](/bookkeeping-saskatoon) and [bookkeeping cleanup](/bookkeeping-cleanup-saskatoon) services.\n- Need to incorporate your contracting business? See [incorporate a business in Saskatoon](/incorporate-saskatoon).\n- [Book a free 30-minute consultation](/booking) with Patrick Vachon at 539 Avenue I N, Saskatoon (`1 (306) 960-0091`).\n\n*Professional Scope Note: Vici SaskStartupSolutions provides monthly bookkeeping, GST/PST SETS tracking, and corporate administration. We are not a CPA firm or law firm.*\n",
+  "faqs": [
+    {
+      "q": "Do construction contractors charge 6% PST on labour and materials in Saskatchewan?",
+      "a": "Yes. Under Saskatchewan Information Bulletin PST-12, real property contractors purchase contract materials PST-exempt using their Vendor's Licence and charge 6% PST on the total contract price (labour and materials) as a separate invoice line."
+    },
+    {
+      "q": "When do Saskatchewan contractors need to file CRA T5018 slips?",
+      "a": "If more than 50% of your business income comes from construction activities, you must file T5018 slips for subcontractors paid over $500 during the reporting period, due 6 months after period end (June 30 for calendar-year filers)."
+    },
+    {
+      "q": "Why do I need a Saskatchewan WCB Clearance Letter before paying subcontractors?",
+      "a": "A WCB Clearance Letter confirms a subcontractor is registered and in good standing so the general contractor or project owner is not held liable for unpaid WCB premiums."
+    }
+  ]
+});
+
+STATIC_BLOG_POSTS.push({
+  "id": "post-46",
+  "slug": "how-to-transfer-sole-proprietorship-to-corporation-saskatchewan-guide",
+  "title": "Incorporating a Sole Proprietorship in Saskatchewan: CRA BN, GST44 & Section 85 Transition",
+  "seo_title": "Incorporate a Sole Proprietorship Saskatchewan | CRA & GST44 Guide | Vici",
+  "seo_description": "Moving from self-employed to incorporated in Saskatchewan: new CRA Business Number, Form GST44 asset transfer election, Section 85 CPA rollover & ISC steps.",
+  "featured_image": "https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Saskatchewan sole proprietor transitioning to an incorporated business structure in Saskatoon.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T12:00:00Z",
+  "updated_at": "2026-12-18T12:00:00Z",
+  "content": "When a Saskatchewan sole proprietorship grows in revenue or commercial liability, incorporating under *The Business Corporations Act, 2021 (SBCA)* creates a separate legal entity taxed at Saskatchewan's 10% combined small business corporate rate (up to $500K). However, incorporating an existing sole proprietorship requires carefully transitioning your **CRA Business Number**, **GST/PST accounts**, and **business assets**.\n\n**Quick Answer:** Because a Saskatchewan corporation is a separate legal entity, you **cannot** reuse your sole proprietorship's CRA Business Number\u2014you must obtain a new corporate BN9 (`RC`, `RT`, `RP`). To transfer existing equipment, inventory, or goodwill without immediate GST friction, both parties can file **CRA Form GST44** (Section 167 election), and to defer capital gains or CCA recapture, coordinate with a CPA on a **Section 85 Rollover (Form T2057)**.\n\n| Transition Step | Authority / Form | Key Administrative Rule |\n| :--- | :--- | :--- |\n| **1. Incorporate with ISC** | ISC Corporate Registry | $255 numbered / $305 named (plus trade name release if reusing existing name) |\n| **2. New Corporate CRA BN9** | Canada Revenue Agency | Open new `RC` (Corporate Tax), `RT` (GST), and `RP` (Payroll) accounts |\n| **3. GST/HST Asset Election** | CRA Form GST44 | Joint Section 167 election to transfer business assets without charging GST |\n| **4. Tax-Deferred Rollover** | CRA Form T2057 (CPA/Lawyer) | Section 85 rollover for appreciated equipment, real estate, or goodwill |\n| **5. Close Old Sole Prop RT/T1** | CRA + City of Saskatoon | Close sole prop GST account and file final T2125 stub return on personal T1 |\n\n## Common Mistakes When Moving From Self-Employed to Incorporated\n\n1. **Continuing to Use the Sole Proprietorship Bank Account:** Once incorporated, all new client invoices and payments must flow through a dedicated corporate bank account to preserve limited liability.\n2. **Transferring Vehicles or Equipment Without Valuation:** Transferring appreciated tools, trucks, or customer goodwill into a corporation without proper purchase agreements and CPA tax elections (Form T2057) can trigger unexpected personal capital gains or recaptured depreciation.\n3. **Forgetting Municipal & WCB Updates:** Update your [City of Saskatoon business licence](/blogs/city-of-saskatoon-business-licence-renewal-sets-pst-guide), Saskatchewan WCB account, and SETS PST Vendor's Licence to reflect the new corporate entity.\n\n## Coordinate Your Incorporation & Bookkeeping Transition\n\n- Start with our [incorporate a business in Saskatoon](/incorporate-saskatoon) administration page.\n- Set up clean opening corporate balances with [small business bookkeeping Saskatoon](/bookkeeping-saskatoon).\n- [Book a free 30-minute consultation](/booking) with Patrick Vachon (`1 (306) 960-0091`).\n\n*Professional Scope Note: Vici SaskStartupSolutions provides incorporation administration, CRA/ISC registrations, and bookkeeping transition support. We are not a CPA firm or law firm; Section 85 rollovers (Form T2057) and legal asset purchase agreements must be executed by your appointed CPA or corporate lawyer.*\n",
+  "faqs": [
+    {
+      "q": "Can I keep my sole proprietorship CRA Business Number when I incorporate in Saskatchewan?",
+      "a": "No. A corporation is a separate legal person, so it receives a new 9-digit CRA Business Number with RC (corporate tax), RT (GST), and RP (payroll) accounts, and the old sole proprietorship GST account is closed after transition."
+    },
+    {
+      "q": "Do I have to charge GST when transferring sole proprietorship assets to my new corporation?",
+      "a": "Often no, if both the sole proprietorship and the new corporation qualify and jointly file CRA Form GST44 (Section 167 election) to transfer all or substantially all business assets tax-free for GST purposes."
+    },
+    {
+      "q": "What is a Section 85 rollover when incorporating a sole proprietorship?",
+      "a": "Under Section 85 of the Income Tax Act (Form T2057), a CPA or tax lawyer can help transfer appreciated business assets or goodwill into your new corporation in exchange for shares on a tax-deferred basis."
+    }
+  ]
+});
+
+STATIC_BLOG_POSTS.push({
+  "id": "post-47",
+  "slug": "saskatchewan-digital-receipts-bookkeeping-records-cra-ic78-10r5",
+  "title": "Digital Receipts & Small Business Records in Saskatchewan: CRA IC78-10R5 6-Year Guide",
+  "seo_title": "Digital Receipts & CRA Recordkeeping Saskatchewan | IC78-10R5 | Vici",
+  "seo_description": "Can Saskatchewan businesses keep digital receipts? Complete CRA IC78-10R5 guide: 6-year retention rules, QBO/Xero/Dext audit standards & SK PST audit preparation.",
+  "featured_image": "https://images.pexels.com/photos/4386321/pexels-photo-4386321.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Small business owner scanning receipts into cloud bookkeeping software in Saskatoon.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T12:00:00Z",
+  "updated_at": "2026-12-18T12:00:00Z",
+  "content": "Saskatchewan entrepreneurs frequently ask two practical compliance questions: *What records should a small business keep in Saskatchewan?* and *Can I keep business receipts digitally instead of storing boxes of fading thermal paper?*\n\n**Quick Answer:** Yes\u2014under **CRA Information Circular IC78-10R5**, Saskatchewan businesses can legally keep digital receipts and destroy paper originals once scanned, provided the electronic images are legible, complete (showing vendor, date, amount, and GST/PST), backed up securely, and exportable in a readable format within Canada for **at least 6 years** from the end of the tax year.\n\n| Record Type | Mandatory Supporting Proof | Retention Period |\n| :--- | :--- | :--- |\n| **Expenses & Purchases** | Itemized vendor receipts/invoices (not just credit card line items) | 6 years from end of tax year |\n| **Sales & Revenue** | Issued invoices, POS merchant summaries, bank deposit logs | 6 years from end of tax year |\n| **Capital Assets & Vehicles** | Purchase/sale contracts, vehicle mileage logbooks | 6 years *after* asset disposal/sale |\n| **Corporate Minute Book** | Articles, bylaws, resolutions, share & ISC registers | Permanent life of corporation + 2 years |\n\n## Why Credit Card Statements Alone Fail CRA & SK PST Audits\n\nA bank or credit card statement only proves a payment occurred\u2014it does not show *what* was purchased or whether 5% GST or 6% Saskatchewan PST was charged. During a **CRA GST Input Tax Credit (ITC) review** or **Saskatchewan Ministry of Finance PST audit**, auditors disallow deductions and ITCs that lack itemized receipts showing the vendor's GST registration number.\n\n## Best Practice Digital Workflow (QBO, Xero & Dext)\n\n1. **Scan Thermal Receipts Immediately:** Fuel, hardware, and meal receipts fade within months; capture them with Dext or QuickBooks Online mobile capture the same day.\n2. **Standardize File Naming & Cloud Backups:** Keep readable PDF/JPEG backups accessible in Canada so records remain available even if you switch software subscriptions.\n3. **Pair with Monthly Reconciliations:** Match every digital receipt to your monthly bank and credit card statements through [monthly bookkeeping services in Saskatoon](/bookkeeping-saskatoon) or catch up overdue archives via [bookkeeping cleanup](/bookkeeping-cleanup-saskatoon).\n\n- [Book a free 30-minute consultation](/booking) with Patrick Vachon at 539 Avenue I N, Saskatoon (`1 (306) 960-0091`).\n\n*Professional Scope Note: Vici SaskStartupSolutions provides digital bookkeeping workflows and CRA-ready record organization. We are not a CPA firm or law firm.*\n",
+  "faqs": [
+    {
+      "q": "Can I keep business receipts digitally in Saskatchewan?",
+      "a": "Yes. Under CRA IC78-10R5, digitized receipts are legally accepted as source documents if they are legible, complete, backed up securely in an accessible format in Canada, and retained for at least 6 years."
+    },
+    {
+      "q": "How long must a Saskatchewan small business keep tax and bookkeeping records?",
+      "a": "All books, receipts, bank statements, and tax filings must be kept for at least 6 years from the end of the relevant tax year (or 6 years from the filing date if filed late, and 6 years after disposal for capital assets)."
+    },
+    {
+      "q": "Is a credit card statement enough proof for a CRA or Saskatchewan PST audit?",
+      "a": "No. Credit card statements do not itemize goods purchased or vendor GST numbers; you must retain the itemized vendor invoice or receipt."
+    }
+  ]
+});
+
 
 export const BLOG_POSTS_BY_SLUG = Object.fromEntries(STATIC_BLOG_POSTS.map(p => [p.slug, p]));

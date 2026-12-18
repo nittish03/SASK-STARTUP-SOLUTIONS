@@ -731,5 +731,47 @@ export const BLOG_FAQS = {
         "q": "How quickly must I update director or address changes on the ISC Corporate Registry?",
         "a": "Under Saskatchewan's The Business Corporations Act, 2021, changes to your registered office (Form 2) or directors and officers (Form 3) must be filed with ISC within 15 days of the change."
     }
+],
+  "saskatchewan-trades-construction-pst-wcb-t5018-bookkeeping-guide": [
+    {
+        "q": "Do construction contractors charge 6% PST on labour and materials in Saskatchewan?",
+        "a": "Yes. Under Saskatchewan Information Bulletin PST-12, real property contractors purchase contract materials PST-exempt using their Vendor's Licence and charge 6% PST on the total contract price (labour and materials) as a separate invoice line."
+    },
+    {
+        "q": "When do Saskatchewan contractors need to file CRA T5018 slips?",
+        "a": "If more than 50% of your business income comes from construction activities, you must file T5018 slips for subcontractors paid over $500 during the reporting period, due 6 months after period end (June 30 for calendar-year filers)."
+    },
+    {
+        "q": "Why do I need a Saskatchewan WCB Clearance Letter before paying subcontractors?",
+        "a": "A WCB Clearance Letter confirms a subcontractor is registered and in good standing so the general contractor or project owner is not held liable for unpaid WCB premiums."
+    }
+],
+  "how-to-transfer-sole-proprietorship-to-corporation-saskatchewan-guide": [
+    {
+        "q": "Can I keep my sole proprietorship CRA Business Number when I incorporate in Saskatchewan?",
+        "a": "No. A corporation is a separate legal person, so it receives a new 9-digit CRA Business Number with RC (corporate tax), RT (GST), and RP (payroll) accounts, and the old sole proprietorship GST account is closed after transition."
+    },
+    {
+        "q": "Do I have to charge GST when transferring sole proprietorship assets to my new corporation?",
+        "a": "Often no, if both the sole proprietorship and the new corporation qualify and jointly file CRA Form GST44 (Section 167 election) to transfer all or substantially all business assets tax-free for GST purposes."
+    },
+    {
+        "q": "What is a Section 85 rollover when incorporating a sole proprietorship?",
+        "a": "Under Section 85 of the Income Tax Act (Form T2057), a CPA or tax lawyer can help transfer appreciated business assets or goodwill into your new corporation in exchange for shares on a tax-deferred basis."
+    }
+],
+  "saskatchewan-digital-receipts-bookkeeping-records-cra-ic78-10r5": [
+    {
+        "q": "Can I keep business receipts digitally in Saskatchewan?",
+        "a": "Yes. Under CRA IC78-10R5, digitized receipts are legally accepted as source documents if they are legible, complete, backed up securely in an accessible format in Canada, and retained for at least 6 years."
+    },
+    {
+        "q": "How long must a Saskatchewan small business keep tax and bookkeeping records?",
+        "a": "All books, receipts, bank statements, and tax filings must be kept for at least 6 years from the end of the relevant tax year (or 6 years from the filing date if filed late, and 6 years after disposal for capital assets)."
+    },
+    {
+        "q": "Is a credit card statement enough proof for a CRA or Saskatchewan PST audit?",
+        "a": "No. Credit card statements do not itemize goods purchased or vendor GST numbers; you must retain the itemized vendor invoice or receipt."
+    }
 ]
 };
