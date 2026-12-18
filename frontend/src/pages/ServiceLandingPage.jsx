@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, CheckCircle, ChevronRight, HelpCircle, Phone } from "lucide-react";
 import Seo from "@/components/Seo";
-import { Reveal, MaskedLine } from "@/components/Reveal";
+import { MaskedLine } from "@/components/Reveal";
 import { SERVICE_LANDING_PAGES } from "@/data/landingPages";
 import { BLOG_POSTS_BY_SLUG } from "@/data/blogPosts";
 
@@ -17,66 +17,63 @@ export default function ServiceLandingPage({ slug }) {
     .map((s) => SERVICE_LANDING_PAGES[s])
     .filter(Boolean);
 
-  const schema = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Service",
-        "@id": `${pageUrl}#service`,
-        "name": page.h1,
-        "description": page.seoDescription,
-        "url": pageUrl,
-        "serviceType": page.shortTitle,
-        "areaServed": [
-          { "@type": "City", "name": "Saskatoon" },
-          { "@type": "AdministrativeArea", "name": "Saskatchewan" }
-        ],
-        "provider": {
-          "@type": "AccountingService",
-          "@id": "https://saskstartupsolutions.ca/#business",
-          "name": "Vici SaskStartupSolutions",
-          "telephone": "+1-306-960-0091",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "539 Avenue I N",
-            "addressLocality": "Saskatoon",
-            "addressRegion": "SK",
-            "postalCode": "S7L 2G9",
-            "addressCountry": "CA"
-          }
+  const schema = [
+    {
+      "@type": "Service",
+      "@id": `${pageUrl}#service`,
+      "name": page.h1,
+      "description": page.seoDescription,
+      "url": pageUrl,
+      "serviceType": page.shortTitle,
+      "areaServed": [
+        { "@type": "City", "name": "Saskatoon" },
+        { "@type": "AdministrativeArea", "name": "Saskatchewan" }
+      ],
+      "provider": {
+        "@type": "AccountingService",
+        "@id": "https://saskstartupsolutions.ca/#organization",
+        "name": "Vici SaskStartupSolutions",
+        "telephone": "+1-306-960-0091",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "539 Avenue I N",
+          "addressLocality": "Saskatoon",
+          "addressRegion": "SK",
+          "postalCode": "S7L 2G9",
+          "addressCountry": "CA"
         }
-      },
-      {
-        "@type": "HowTo",
-        "@id": `${pageUrl}#howto`,
-        "name": page.stepsTitle,
-        "step": page.steps.map((step, i) => ({
-          "@type": "HowToStep",
-          "position": i + 1,
-          "name": step.name,
-          "text": step.text
-        }))
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": `${pageUrl}#breadcrumb`,
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://saskstartupsolutions.ca/" },
-          { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://saskstartupsolutions.ca/services" },
-          { "@type": "ListItem", "position": 3, "name": page.shortTitle, "item": pageUrl }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": `${pageUrl}#faq`,
-        "mainEntity": page.faqs.map((f) => ({
-          "@type": "Question",
-          "name": f.q,
-          "acceptedAnswer": { "@type": "Answer", "text": f.a }
-        }))
       }
-    ]
-  };
+    },
+    {
+      "@type": "HowTo",
+      "@id": `${pageUrl}#howto`,
+      "name": page.stepsTitle,
+      "step": page.steps.map((step, i) => ({
+        "@type": "HowToStep",
+        "position": i + 1,
+        "name": step.name,
+        "text": step.text
+      }))
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${pageUrl}#breadcrumb`,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://saskstartupsolutions.ca/" },
+        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://saskstartupsolutions.ca/services" },
+        { "@type": "ListItem", "position": 3, "name": page.shortTitle, "item": pageUrl }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${pageUrl}#faq`,
+      "mainEntity": page.faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    }
+  ];
 
   return (
     <div data-testid={`landing-page-${page.slug}`}>
@@ -114,7 +111,7 @@ export default function ServiceLandingPage({ slug }) {
           {/* Direct-Answer AEO Summary Box */}
           <div className="mt-8 rounded-2xl border border-white/25 bg-white/10 p-6 backdrop-blur-sm">
             <p className="font-sans text-xs font-semibold uppercase tracking-widest text-canary">
-              Direct Answer — {page.quickAnswerQuestion}
+              Direct Answer: {page.quickAnswerQuestion}
             </p>
             <p className="mt-2 font-serif text-base leading-relaxed text-white/95 sm:text-lg">
               {page.quickAnswer}
@@ -149,42 +146,40 @@ export default function ServiceLandingPage({ slug }) {
             ))}
           </div>
 
-          <Reveal>
-            <div className="mt-12 rounded-3xl border-2 border-black/15 bg-white p-6 shadow-sm sm:p-8">
-              <h2 id="comparison-heading" className="font-serif text-2xl font-bold uppercase tracking-tight text-black sm:text-3xl">
-                {page.comparisonTitle}
-              </h2>
-              <div className="mt-6 overflow-x-auto">
-                <table className="w-full border-collapse text-left">
-                  <thead>
-                    <tr className="bg-bookgreen text-white">
-                      {page.comparisonHeaders.map((h) => (
-                        <th key={h} className="p-3 font-sans text-xs font-semibold uppercase tracking-wider sm:text-sm">
-                          {h}
-                        </th>
+          <div className="mt-12 rounded-3xl border-2 border-black/15 bg-white p-6 shadow-sm sm:p-8">
+            <h2 id="comparison-heading" className="font-serif text-2xl font-bold uppercase tracking-tight text-black sm:text-3xl">
+              {page.comparisonTitle}
+            </h2>
+            <div className="mt-6 overflow-x-auto">
+              <table className="w-full border-collapse text-left">
+                <thead>
+                  <tr className="bg-bookgreen text-white">
+                    {page.comparisonHeaders.map((h) => (
+                      <th key={h} className="p-3 font-sans text-xs font-semibold uppercase tracking-wider sm:text-sm">
+                        {h}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {page.comparisonRows.map((row, idx) => (
+                    <tr key={idx} className={idx % 2 === 1 ? "bg-black/[0.03]" : ""}>
+                      {row.map((cell, cIdx) => (
+                        <td
+                          key={cIdx}
+                          className={`border border-black/15 p-3 align-top font-serif text-sm sm:text-base ${
+                            cIdx === 0 ? "font-bold text-black" : "text-black/80"
+                          }`}
+                        >
+                          {cell}
+                        </td>
                       ))}
                     </tr>
-                  </thead>
-                  <tbody>
-                    {page.comparisonRows.map((row, idx) => (
-                      <tr key={idx} className={idx % 2 === 1 ? "bg-black/[0.03]" : ""}>
-                        {row.map((cell, cIdx) => (
-                          <td
-                            key={cIdx}
-                            className={`border border-black/15 p-3 align-top font-serif text-sm sm:text-base ${
-                              cIdx === 0 ? "font-bold text-black" : "text-black/80"
-                            }`}
-                          >
-                            {cell}
-                          </td>
-                        ))}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+                  ))}
+                </tbody>
+              </table>
             </div>
-          </Reveal>
+          </div>
         </div>
       </section>
 
@@ -196,12 +191,10 @@ export default function ServiceLandingPage({ slug }) {
           </h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             {page.steps.map((step, idx) => (
-              <Reveal key={idx} delay={idx * 0.06}>
-                <div className="h-full rounded-2xl border-2 border-black/10 bg-praxeti/60 p-6">
-                  <h3 className="font-serif text-lg font-bold text-black">{step.name}</h3>
-                  <p className="mt-2 font-serif text-base leading-relaxed text-black/80">{step.text}</p>
-                </div>
-              </Reveal>
+              <div key={idx} className="h-full rounded-2xl border-2 border-black/10 bg-praxeti/60 p-6">
+                <h3 className="font-serif text-lg font-bold text-black">{step.name}</h3>
+                <p className="mt-2 font-serif text-base leading-relaxed text-black/80">{step.text}</p>
+              </div>
             ))}
           </div>
 

@@ -267,12 +267,12 @@ export const SERVICE_LANDING_PAGES = {
     shortTitle: "Bookkeeping Cleanup Saskatoon",
     badge: "Catch-Up & Overdue CRA Records",
     h1: "Bookkeeping Cleanup & Catch-Up Services in Saskatoon",
-    seoTitle: "Bookkeeping Cleanup Saskatoon | Fix Overdue Books & Unfiled Taxes | Vici",
+    seoTitle: "Bookkeeping Cleanup Saskatoon | Catch-Up & Overdue Books | Vici",
     seoDescription:
-      "Months or years behind on bookkeeping in Saskatoon? Systematic 4-phase bookkeeping cleanup, bank statement reconstruction, GST/PST catch-up, and T2/T2125 tax-ready ledgers.",
+      "Need bookkeeping cleanup in Saskatoon? Patrick Vachon rebuilds overdue ledgers, GST/PST & CRA IC78-10R5 records for T2 or T2125 filings. Call 306-960-0091.",
     quickAnswerQuestion: "How does catch-up bookkeeping cleanup work if your business is years behind?",
     quickAnswer:
-      "Bookkeeping cleanup reconstructs overdue fiscal periods through a structured four-phase audit: (1) collecting missing monthly bank, card, and CRA statements; (2) digitizing and matching missing vendor invoices and receipts; (3) recalculating GST and 6% SK PST returns to recover unclaimed Input Tax Credits; and (4) producing reconciled annual trial balances for overdue T2 or T2125 filings.",
+      "Bookkeeping cleanup in Saskatoon reconstructs overdue fiscal periods through a four-phase audit: (1) collecting missing monthly bank, card, and CRA statements; (2) digitizing and matching vendor invoices under the CRA IC78-10R5 6-year digital receipt rule; (3) recalculating 5% GST and 6% SK PST returns to recover unclaimed Input Tax Credits; and (4) producing reconciled annual trial balances for overdue T2 or T2125 filings. Note: Vici SaskStartupSolutions (Patrick Vachon, 539 Avenue I N, Saskatoon) is an administrative bookkeeping practice, not a CPA firm or law firm.",
     introParagraphs: [
       "Falling months or years behind on receipts, bank reconciliations, and tax filings happens quickly when founders prioritize customer delivery over paperwork. Leaving overdue periods unaddressed leads to CRA arbitrary tax assessments, frozen corporate accounts, and missed Input Tax Credits.",
       "Our Saskatoon bookkeeping cleanup service removes the overwhelm without judgment. We work systematically month-by-month through multi-year backlogs to rebuild accurate ledgers and restore CRA and ISC good standing."
@@ -313,15 +313,19 @@ export const SERVICE_LANDING_PAGES = {
     faqs: [
       {
         q: "Can you clean up 2 to 5 years of unfiled bookkeeping in Saskatoon?",
-        a: "Yes. We routinely reconstruct multi-year backlogs using bank statement archives, vendor invoices, and CRA My Business Account history so overdue periods can be brought current."
+        a: "Yes. We routinely reconstruct multi-year backlogs using bank statement archives, vendor invoices, and CRA My Business Account history so overdue periods can be brought current. Turnaround depends on transaction volume and record availability, with no guaranteed timelines."
       },
       {
-        q: "What if I lost paper receipts from two years ago?",
-        a: "We work with bank statements, vendor portals, e-transfer logs, utility billing archives, and email invoices to reconstruct verifiable proof of business expenses within CRA guidelines."
+        q: "What if I lost paper receipts? Does CRA accept digital copies (CRA IC78-10R5)?",
+        a: "Yes. Under CRA Information Circular IC78-10R5, businesses must keep books and supporting receipts for 6 years from the end of the last tax year they relate to, and legible electronic/digital scans are accepted when kept in an accessible format. For missing paper slips, we reconstruct verifiable proof from bank statements, vendor portals, e-transfer logs, and email invoices."
       },
       {
         q: "Do you handle the ISC side if my corporation was also struck off?",
-        a: "Yes. Often overdue books coincide with missed ISC annual returns. Alongside bookkeeping cleanup, we administer ISC annual return catch-up and corporate restoration paperwork."
+        a: "Yes. Overdue books often coincide with missed ISC annual returns ($60 CAD statutory fee on time vs. $110 CAD late). Alongside bookkeeping cleanup, we administer ISC annual return catch-up and corporate restoration paperwork ($160 statutory fee plus arrears)."
+      },
+      {
+        q: "Is Vici SaskStartupSolutions a CPA firm or law firm?",
+        a: "No. Led by Patrick Vachon at 539 Avenue I N, Saskatoon, SK S7L 2G9 (1 (306) 960-0091), Vici SaskStartupSolutions is an administrative bookkeeping and corporate registry practice, not a CPA firm and not a law firm. We collaborate with your chosen CPA or lawyer whenever formal assurance or legal advice is required."
       }
     ],
     relatedBlogSlugs: [
@@ -342,12 +346,12 @@ export const SERVICE_LANDING_PAGES = {
     shortTitle: "ISC Annual Returns & Registry",
     badge: "Good Standing & SBCA 2021 Compliance",
     h1: "Saskatchewan ISC Annual Returns & Corporate Registry Administration",
-    seoTitle: "ISC Annual Returns Saskatchewan | Corporate Registry & Restoration | Vici",
+    seoTitle: "ISC Annual Return Help Saskatoon | SK Registry & Revival | Vici",
     seoDescription:
-      "Stay in good standing with Information Services Corporation (ISC). On-time Saskatchewan corporate annual returns ($60 fee), director updates, SBCA 2021 Beneficial Ownership registers & restoration.",
+      "ISC annual return help in Saskatoon & SK. File on time ($60 vs. $110 late), update directors, SBCA 2021 registers & restorations. Call Patrick at 306-960-0091.",
     quickAnswerQuestion: "What is a Saskatchewan ISC annual return and when is it due?",
     quickAnswer:
-      "Every Saskatchewan corporation must file an annual return with Information Services Corporation (ISC) at the end of the month following its incorporation anniversary ($60 statutory fee when filed on time) to maintain active legal standing, confirm directors and registered addresses, and update SBCA 2021 Beneficial Ownership / ISC Register records. It is completely separate from CRA T2 corporate tax filing.",
+      "Every Saskatchewan corporation must file an annual return with Information Services Corporation (ISC) by the end of the month following its incorporation anniversary ($60 CAD statutory fee on time vs. $110 CAD late) to maintain active legal standing, confirm directors and registered addresses, and keep SBCA 2021 Beneficial Ownership / ISC Register records current. It is completely separate from CRA T2 corporate tax filing.",
     introParagraphs: [
       "One of the most common compliance emergencies in Saskatchewan happens when owners file their CRA T2 tax return and assume their corporation is automatically renewed with the province. In reality, Information Services Corporation (ISC) operates independently from the CRA.",
       "Missing ISC annual returns triggers overdue notices, loss of good standing (which blocks bank loans, commercial leases, and certificates of status), and eventual involuntary strike-off. We manage ongoing ISC filings, director/address updates, name renewals, and corporate restoration administration."
@@ -355,10 +359,10 @@ export const SERVICE_LANDING_PAGES = {
     comparisonTitle: "Saskatchewan ISC Registry Maintenance & Filing Schedule (2026)",
     comparisonHeaders: ["ISC Registry Action", "Statutory Government Fee", "Required Frequency / Trigger", "Consequence of Missing"],
     comparisonRows: [
-      ["Corporate Annual Return (On Time)", "$60 CAD", "Annually (due end of month after anniversary)", "Late penalty + loss of Certificate of Good Standing"],
+      ["Corporate Annual Return (On Time vs. Late)", "$60 CAD on time / $110 CAD late", "Annually (due end of month after anniversary)", "Late penalty + loss of Certificate of Good Standing"],
       ["Struck Corporation Restoration / Revival", "$160 restoration + arrears returns", "When struck off for unfiled annual returns", "Corporation cannot legally contract, sue, or finance assets until revived"],
       ["Business Name Renewal (Sole Prop / Part.)", "$60 CAD", "Every 3 years from registration date", "Business name registration expires and becomes available to competitors"],
-      ["Director / Registered Office Change (Form 2/3)", "$0 – $20 statutory update", "Within 15 days of address or director change", "Legal notices go to outdated addresses; potential default risk"],
+      ["Director / Registered Office Change (Form 2/3)", "$0 - $20 statutory update", "Within 15 days of address or director change", "Legal notices go to outdated addresses; potential default risk"],
       ["SBCA 2021 Beneficial Ownership Register", "Internal / ISC Register filing", "Maintained continuously + updated on share changes", "Mandatory transparency for individuals holding 25%+ control/shares"]
     ],
     stepsTitle: "What We Manage Under Ongoing ISC Corporate Registry Administration",
@@ -388,16 +392,20 @@ export const SERVICE_LANDING_PAGES = {
     ],
     faqs: [
       {
-        q: "How much is the ISC annual return fee in Saskatchewan?",
-        a: "The standard statutory government fee to file a Saskatchewan corporate annual return on time with ISC is $60 CAD. Overdue filings attract additional statutory late fees."
+        q: "How much is the ISC annual return fee in Saskatchewan (on time vs. late)?",
+        a: "The statutory government fee to file a Saskatchewan corporate annual return on time with ISC is $60 CAD. If filed late (after the due date at the end of the month following your incorporation anniversary), the statutory fee increases to $110 CAD."
       },
       {
         q: "What happens if my Saskatchewan corporation is struck off by ISC?",
-        a: "When two consecutive annual return cycles are missed, ISC can strike the corporation from the register, ending active good standing and freezing corporate banking or asset transfers until an official Articles of Revival / Restoration package is filed."
+        a: "When two consecutive annual return cycles are missed, ISC can strike the corporation from the register, ending active good standing and freezing corporate banking or asset transfers until an official Articles of Revival / Restoration package ($160 statutory fee plus arrears) is filed. Processing depends on ISC examiner queues, with no guaranteed timelines."
+      },
+      {
+        q: "Does filing an ISC annual return replace a company annual meeting (AGM)?",
+        a: "No, they are separate requirements. Under Saskatchewan's The Business Corporations Act, 2021 (SBCA 2021), corporations can satisfy their annual company meeting obligation by signing a unanimous written resolution in lieu of an AGM, while still filing the annual return with ISC."
       },
       {
         q: "How is a sole proprietorship renewal different from a corporate annual return?",
-        a: "Sole proprietorships and partnerships renew their registered trade name once every three years ($60 statutory fee), whereas incorporated businesses must file an ISC Annual Return every year."
+        a: "Sole proprietorships and partnerships renew their registered trade name once every three years ($60 statutory fee), whereas incorporated businesses must file an ISC Annual Return every year. Vici SaskStartupSolutions (Patrick Vachon, 539 Avenue I N, Saskatoon, 1 (306) 960-0091) provides administrative registry support and is not a law firm or CPA firm."
       }
     ],
     relatedBlogSlugs: [
@@ -418,14 +426,14 @@ export const SERVICE_LANDING_PAGES = {
     shortTitle: "Newcomer & Multilingual Setup",
     badge: "English • Français • Русский • Հայերեն",
     h1: "Multilingual Newcomer Business Setup & Bookkeeping in Saskatoon",
-    seoTitle: "Newcomer Business Setup Saskatoon | English, French, Russian & Armenian | Vici",
+    seoTitle: "Newcomer Business Setup Saskatoon | EN, FR, RU & HY Help | Vici",
     seoDescription:
-      "First-time business owner support & newcomer business registration in Saskatchewan. Consultations, incorporation, CRA setup, and bookkeeping in English, French, Russian, and Armenian.",
+      "Business setup help for newcomers in Saskatoon. French, Russian, Armenian & English speaking bookkeeper & ISC registration support. Call 306-960-0091.",
     quickAnswerQuestion: "Can newcomers and non-citizens register or incorporate a business in Saskatchewan?",
     quickAnswer:
-      "Yes. Permanent residents and newcomers with eligible work/business status can register sole proprietorships ($115 ISC fee) or incorporate provincially ($255–$305 ISC fee). Crucially, under Saskatchewan's The Business Corporations Act, 2021 (SBCA 2021), there is zero Canadian citizenship or residency requirement for corporate directors, and Vici SaskStartupSolutions provides guidance in English, French, Russian, and Armenian.",
+      "Yes. Permanent residents and newcomers with eligible work/business status can register sole proprietorships ($115 ISC fee) or incorporate provincially ($255-$305 ISC fee). Under Saskatchewan's The Business Corporations Act, 2021 (SBCA 2021), there is zero Canadian citizenship or residency requirement for corporate directors. Patrick Vachon at Vici SaskStartupSolutions (539 Avenue I N, Saskatoon, 1 (306) 960-0091) offers business setup help for newcomers and bookkeeping support in English, French, Russian, and Armenian.",
     introParagraphs: [
-      "Starting your first business in a new country means learning unfamiliar rules for ISC Corporate Registry filings, federal GST versus non-refundable 6% Saskatchewan PST, CRA source deductions, and banking Know-Your-Customer requirements—often while navigating technical terminology in a second language.",
+      "Starting your first business in a new country means learning unfamiliar rules for ISC Corporate Registry filings, federal GST versus non-refundable 6% Saskatchewan PST, CRA source deductions, and banking Know-Your-Customer requirements, often while navigating technical terminology in a second language.",
       "Led by University of Saskatchewan alumnus Patrick Vachon, Vici SaskStartupSolutions supports newcomer entrepreneurs and first-time founders across Saskatoon and Saskatchewan with clear, step-by-step guidance in English, French (Français), Russian (Русский), and Armenian (Հայերեն)."
     ],
     comparisonTitle: "First-Time & Newcomer Saskatchewan Launch Roadmap",
@@ -458,7 +466,7 @@ export const SERVICE_LANDING_PAGES = {
     highlightsTitle: "Why Saskatoon Newcomers Choose Vici SaskStartupSolutions",
     highlights: [
       "Four Working Languages: Consultations and ongoing administrative communication in English, French (Français), Russian (Русский), and Armenian (Հայերեն).",
-      "Clear Immigration & Legal Boundaries: We assist with business administration, registry paperwork, and bookkeeping—we do not provide immigration legal representation or licensed legal/CPA opinions, and collaborate cleanly with your immigration or legal counsel.",
+      "Clear Immigration & Legal Boundaries: We assist with business administration, registry paperwork, and bookkeeping. We do not provide immigration legal representation, CPA assurance, or licensed legal opinions, and we collaborate cleanly with your immigration or legal counsel.",
       "Local Saskatoon Presence: Meet face-to-face at 539 Avenue I N, Saskatoon, SK S7L 2G9 or work remotely anywhere across Saskatchewan."
     ],
     faqs: [
@@ -467,12 +475,16 @@ export const SERVICE_LANDING_PAGES = {
         a: "No. Under Saskatchewan's The Business Corporations Act, 2021, corporate directors do not have to be Canadian citizens or residents. However, if you intend to work actively inside Canada, ensure your immigration permit authorizes self-employment or business operation."
       },
       {
-        q: "What languages does Vici SaskStartupSolutions support?",
-        a: "We offer direct consultations and ongoing administrative & bookkeeping coordination in English, French (Français), Russian (Русский), and Armenian (Հայերեն)."
+        q: "Where can I find a French, Russian, or Armenian speaking bookkeeper in Saskatoon?",
+        a: "Vici SaskStartupSolutions (Patrick Vachon, 539 Avenue I N, Saskatoon, SK S7L 2G9, 1 (306) 960-0091) provides multilingual consultations, business setup help for newcomers, and ongoing bookkeeping in English, French (Français), Russian (Русский), and Armenian (Հայերեն)."
       },
       {
         q: "Can you help me open a business bank account and register for GST/PST?",
-        a: "Yes. We prepare the ISC certificates, corporate profile, and director banking resolutions banks request, and coordinate your CRA Business Number, GST, Payroll, and Saskatchewan SETS PST registrations."
+        a: "Yes. We prepare the ISC certificates, corporate profile, and director banking resolutions banks request, and coordinate your CRA Business Number, GST, Payroll, and Saskatchewan SETS PST registrations. Processing depends on bank and government queues, with no guaranteed timelines."
+      },
+      {
+        q: "How long do newcomers need to keep business receipts for CRA?",
+        a: "Under CRA IC78-10R5, businesses must retain books and supporting receipts for 6 years from the end of the last tax year they relate to; legible digital scans are accepted. Note that Vici SaskStartupSolutions is an administrative and bookkeeping practice, not a CPA firm and not a law firm."
       }
     ],
     relatedBlogSlugs: [
@@ -583,24 +595,25 @@ export const SERVICE_LANDING_PAGES = {
     shortTitle: "Corporate Tax & T2 Filing Saskatoon",
     badge: "Corporate Tax Compliance & T2 Administration",
     h1: "Corporate Tax Filing Help & T2 Corporate Tax Returns in Saskatoon",
-    seoTitle: "Corporate Tax Filing Help Saskatoon | T2 Return Preparation & GIFI | Vici",
+    seoTitle: "Saskatoon Corporate Taxes | T2 Return & GIFI Prep | Vici",
     seoDescription:
-      "Expert corporate tax filing help and T2 return administration in Saskatoon. Saskatchewan 1% small business tax rate up to $600k, CRA GIFI schedules, GST/PST reconciliations, and fiscal year-end filings.",
-    quickAnswerQuestion: "When is the T2 corporate tax return due in Saskatchewan, and what is the small business tax rate?",
+      "Saskatoon corporate taxes & T2 prep by Patrick Vachon. Navigate 2026 SK CCPC tiers (10% to $500K, 16% $500K-$600K, 27% over $600K) & GIFI. Call 306-960-0091.",
+    quickAnswerQuestion: "When is the T2 corporate tax return due in Saskatchewan, and what are the 2026 CCPC tax tiers?",
     quickAnswer:
-      "In Saskatchewan, your corporation's T2 income tax return must be filed with the Canada Revenue Agency (CRA) within 6 months of your fiscal year-end. However, any corporate income tax owing must be paid within 3 months of fiscal year-end for Canadian-Controlled Private Corporations (CCPCs) claiming the small business deduction to avoid daily compound interest. Saskatchewan boasts Canada's lowest provincial small business corporate income tax rate of just 1% on active business income up to $600,000, which combines with the federal 9% rate for an exceptionally low 10% combined tax rate.",
+      "In Saskatchewan, your corporation's T2 income tax return is due to the CRA within 6 months of fiscal year-end, while any tax owing must be paid within 3 months for eligible CCPCs (2 months otherwise) to avoid daily compound interest. For 2026, Saskatchewan CCPC active business income faces three combined tax tiers: 10% (9% federal + 1% SK) up to $500,000, 16% (15% federal + 1% SK) from $500,000 to $600,000, and 27% (15% federal + 12% SK) above $600,000.",
     introParagraphs: [
-      "Filing an annual corporate tax return (Form T2) with the Canada Revenue Agency is a mandatory statutory obligation for every incorporated business in Saskatchewan—even if the company was inactive or earned zero revenue during the fiscal year. Navigating General Index of Financial Information (GIFI) codes, Capital Cost Allowance (CCA) depreciation schedules, shareholder loan accounts, and Saskatchewan provincial tax schedules requires disciplined recordkeeping.",
-      "At Vici SaskStartupSolutions, located at 539 Avenue I N in Saskatoon, Patrick Vachon leads our T2 corporate tax filing administration and bookkeeping team. We bridge the gap between day-to-day transaction ledgers and CRA tax compliance, assembling audit-ready financial statements, GIFI Schedules 100 & 125, and corporate tax schedules so your corporation takes full advantage of Saskatchewan's 1% small business tax rate without missing deadlines."
+      "Filing an annual corporate tax return (Form T2) with the Canada Revenue Agency is a mandatory statutory obligation for every incorporated business in Saskatchewan, even if the company was inactive or earned zero revenue during the fiscal year. Navigating General Index of Financial Information (GIFI) codes, Capital Cost Allowance (CCA) depreciation schedules, shareholder loan accounts, and Saskatchewan provincial tax tiers requires disciplined recordkeeping.",
+      "At Vici SaskStartupSolutions, located at 539 Avenue I N in Saskatoon, Patrick Vachon leads our T2 corporate tax filing administration and bookkeeping team. We bridge the gap between day-to-day transaction ledgers and CRA tax compliance, assembling audit-ready financial statements, GIFI Schedules 100 & 125, and corporate tax schedules. Note that we are an administrative bookkeeping and tax prep practice, not a CPA firm and not a law firm."
     ],
     comparisonTitle: "2026 Saskatchewan Business Tax Rates & Filing Deadlines",
-    comparisonHeaders: ["Tax Type / Metric", "Saskatchewan Provincial Rate", "Federal CRA Rate", "Statutory Filing / Payment Deadline"],
+    comparisonHeaders: ["Tax Type / Metric", "Saskatchewan Provincial Rate", "Federal CRA Rate", "Combined Rate & Statutory Deadline"],
     comparisonRows: [
-      ["Small Business Corporate Tax (CCPC)", "1.0% (on active business income up to $600,000)", "9.0% (net small business deduction)", "Payment due in 3 months; T2 return due in 6 months of fiscal year-end"],
-      ["General Corporate Income Tax", "12.0% (on income exceeding $600,000)", "15.0% (general rate)", "Payment due in 2 months; T2 return due in 6 months of fiscal year-end"],
+      ["CCPC Small Business (Up to $500K)", "1.0% (SK small business rate)", "9.0% (federal small business deduction)", "10.0% combined; payment due in 3 months, T2 due in 6 months"],
+      ["CCPC SK-Only Tier ($500K-$600K)", "1.0% (SK limit up to $600,000)", "15.0% (federal general rate)", "16.0% combined; payment due in 2-3 months, T2 due in 6 months"],
+      ["General Corporate Income (> $600K)", "12.0% (SK general rate)", "15.0% (federal general rate)", "27.0% combined; payment due in 2 months, T2 due in 6 months"],
       ["Provincial Sales Tax (PST / SETS)", "6.0% (applies to taxable goods & services)", "N/A", "Monthly, quarterly, or annual return based on sales volume"],
       ["Goods & Services Tax (GST)", "N/A", "5.0% (Input Tax Credits refundable)", "Annual (due within 3 months) or quarterly via CRA My Business Account"],
-      ["Statutory Nil Return Requirement", "Mandatory with CRA even if $0 revenue", "Mandatory Form T2 electronic filing", "Filing within 6 months avoids CRA corporate forfeiture & administrative strike-off"]
+      ["Statutory Nil Return Requirement", "Mandatory with CRA even if $0 revenue", "Mandatory Form T2 electronic filing", "Filing within 6 months avoids CRA arbitrary assessments & penalties"]
     ],
     stepsTitle: "Saskatchewan Corporate Tax Administration Workflow",
     steps: [
@@ -634,19 +647,19 @@ export const SERVICE_LANDING_PAGES = {
     faqs: [
       {
         q: "Does my Saskatchewan corporation have to file a T2 if it had zero revenue?",
-        a: "Yes. Every Saskatchewan corporation must file an annual T2 corporate return, even with $0 in revenue or transactions. Filing an annual nil return keeps your corporate registry profile in good standing and prevents the CRA from issuing arbitrary assessments or suspending your Business Number."
+        a: "Yes. Every Saskatchewan corporation must file an annual T2 corporate return, even with $0 in revenue or transactions. Filing an annual nil return keeps your corporate profile in good standing and prevents the CRA from issuing arbitrary assessments."
       },
       {
-        q: "What is the small business corporate tax threshold in Saskatchewan?",
-        a: "Saskatchewan provides a generous small business tax limit of $600,000 CAD of active business income—$100,000 higher than the federal $500,000 limit. Active income up to $600,000 is taxed at just 1% provincially and 9% federally, totaling an effective 10% corporate income tax rate."
+        q: "What are the 2026 Saskatchewan CCPC corporate tax tiers?",
+        a: "For 2026, Saskatchewan CCPCs are taxed in three combined federal + provincial tiers on active business income: 10% (9% federal + 1% SK) up to $500,000; 16% (15% federal + 1% SK) on income from $500,000 to $600,000; and 27% (15% federal + 12% SK) above $600,000."
       },
       {
         q: "What is the difference between the tax payment deadline and the return filing deadline?",
-        a: "This is the most common corporate tax mistake in Canada. For small business CCPCs, any tax balance owing must be paid within 3 months after the fiscal year-end. However, the T2 return itself is not due until 6 months after year-end. Waiting until month 6 to pay your taxes will trigger CRA compound daily arrears interest from month 3."
+        a: "For small business CCPCs, any tax balance owing must be paid within 3 months after the fiscal year-end (2 months for general corporations). However, the T2 return itself is due 6 months after year-end. Waiting until month 6 to pay triggers CRA compound daily arrears interest from the payment due date."
       },
       {
-        q: "What documents do I need to provide for my T2 corporate tax return?",
-        a: "You need your 12-month general ledger, final bank and credit card statements, capital asset purchase receipts, previous year's T2 return and CRA Notice of Assessment, shareholder loan transaction logs, and GST/PST return summaries."
+        q: "How long must I keep receipts for Saskatoon corporate taxes, and are digital copies accepted?",
+        a: "Under CRA IC78-10R5, corporations must retain books, ledgers, and supporting receipts for 6 years from the end of the last tax year they relate to, and legible digital scans are accepted. Vici SaskStartupSolutions (Patrick Vachon, 539 Avenue I N, Saskatoon, 1 (306) 960-0091) is not a CPA firm or law firm and makes no guaranteed CRA turnaround promises."
       }
     ],
     relatedBlogSlugs: [
@@ -666,12 +679,12 @@ export const SERVICE_LANDING_PAGES = {
     shortTitle: "Minute Books & Share Structure",
     badge: "Corporate Registry & Governance Compliance",
     h1: "Corporate Minute Book Setup & Share Structure in Saskatchewan",
-    seoTitle: "Corporate Minute Book Setup Saskatchewan | Share Structure & By-Laws | Vici",
+    seoTitle: "Saskatchewan Company Meeting & Minute Book Setup | Vici",
     seoDescription:
-      "Professional corporate minute book setup, share structure design, and ISC corporate registry administration in Saskatchewan. SBCA 2021 compliant by-laws, director resolutions, and share registers.",
-    quickAnswerQuestion: "What is a corporate minute book in Saskatchewan and why is it legally required?",
+      "Saskatchewan company meeting resolutions, minute books & share registers under SBCA 2021. Annual written resolutions in lieu of AGM. Call 306-960-0091.",
+    quickAnswerQuestion: "What is a corporate minute book in Saskatchewan and do we need an annual company meeting?",
     quickAnswer:
-      "In Saskatchewan, a corporate minute book is the official legal binder or secure digital repository containing all constitutional and operational records of a corporation. Under The Business Corporations Act, 2021 (SBCA 2021), every provincial corporation is legally mandated to maintain an up-to-date minute book at its registered office address. It must house the Certificate and Articles of Incorporation (Form 1-01), General Operating By-law No. 1, initial director and shareholder organizational resolutions, director consent forms, share certificate registers, and the mandatory Register of Individuals with Significant Control (Beneficial Ownership Register). Failure to maintain a minute book can block corporate bank loans, halt company sales, and violate ISC statutory compliance.",
+      "In Saskatchewan, a corporate minute book is the official record binder or digital repository required at the registered office under The Business Corporations Act, 2021 (SBCA 2021). It houses the Articles of Incorporation (Form 1-01), By-law No. 1, organizational resolutions, share registers, and the Register of Individuals with Significant Control. For your annual Saskatchewan company meeting requirement, SBCA 2021 allows voting shareholders to sign a unanimous written resolution in lieu of holding a formal in-person AGM.",
     introParagraphs: [
       "Many business owners incorporate online and receive their Articles of Incorporation from Saskatchewan Information Services Corporation (ISC), believing their corporate formation is complete. However, receiving your ISC certificate is only the first step. Under Saskatchewan's The Business Corporations Act, 2021 (SBCA 2021), a corporation must hold an organizational meeting, enact corporate bylaws, issue authorized shares, and maintain an organized corporate minute book.",
       "At Vici SaskStartupSolutions in Saskatoon, we assemble complete physical and digital corporate minute books for new and existing Saskatchewan corporations. Whether you are setting up a single-founder corporation, designing multi-class voting and non-voting share structures (Class A common, Class B non-voting, Class C preferred), or catching up on neglected corporate resolutions, our team ensures your corporate records satisfy Saskatchewan banks, investors, and ISC compliance standards."
@@ -716,12 +729,16 @@ export const SERVICE_LANDING_PAGES = {
     ],
     faqs: [
       {
+        q: "Do Saskatchewan corporations have to hold an annual company meeting (AGM)?",
+        a: "Not necessarily in person. Under Saskatchewan's The Business Corporations Act, 2021 (SBCA 2021), all voting shareholders can sign a unanimous written resolution in lieu of an AGM to approve financial statements, confirm directors, and dispense with an auditor, alongside filing the annual ISC return ($60 on time vs. $110 late)."
+      },
+      {
         q: "What is the difference between Articles of Incorporation and a Minute Book?",
-        a: "Articles of Incorporation are the public registration forms submitted to Saskatchewan ISC to create the legal corporation. The Minute Book is the internal, private corporate record book containing the bylaws, director resolutions, share registers, and share certificates that actually issue ownership and govern day-to-day corporate operations."
+        a: "Articles of Incorporation are the public registration forms submitted to Saskatchewan ISC to create the legal corporation. The Minute Book is the internal, private corporate record book containing the bylaws, director resolutions, share registers, and share certificates that issue ownership and govern operations."
       },
       {
         q: "Why do Saskatchewan corporations need multiple share classes?",
-        a: "Establishing multiple share classes (such as Class A Voting Common and Class B Non-Voting Common) gives business owners the flexibility to distribute dividends selectively to different shareholders without diluting voting control of the enterprise."
+        a: "Establishing multiple share classes (such as Class A Voting Common and Class B Non-Voting Common) gives business owners flexibility for dividend distribution and equity structuring without diluting voting control. Consult a corporate lawyer or CPA for formal tax or legal share-class structuring."
       },
       {
         q: "Can a corporation be fined for not having an updated Beneficial Ownership register?",
@@ -729,7 +746,7 @@ export const SERVICE_LANDING_PAGES = {
       },
       {
         q: "Can Vici SaskStartupSolutions update an old, neglected minute book?",
-        a: "Yes. If your corporation was formed years ago and the minute book was lost or never created, we reconstruct corporate minutes, pass annual catch-up director resolutions, and update your ISC profile to restore legal compliance."
+        a: "Yes. If your corporation was formed years ago and the minute book was lost or never created, we assemble administrative minute books, annual written resolutions, and ISC profile updates (Patrick Vachon, 539 Avenue I N, Saskatoon, SK S7L 2G9, 1 (306) 960-0091). We are not a law firm and not a CPA firm."
       }
     ],
     relatedBlogSlugs: [

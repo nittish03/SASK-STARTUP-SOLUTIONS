@@ -689,5 +689,47 @@ export const BLOG_FAQS = {
         "q": "When are Saskatchewan T2 corporate taxes due vs. the T2 return?",
         "a": "For eligible CCPCs, any corporate tax balance owing must be paid within 3 months of fiscal year-end to avoid interest, while the T2 return must be filed within 6 months of year-end."
     }
+],
+  "french-russian-armenian-bookkeeping-business-setup-saskatoon": [
+    {
+        "q": "Can I get business setup and bookkeeping help in French, Russian, or Armenian in Saskatoon?",
+        "a": "Yes. Patrick Vachon (a University of Saskatchewan graduate fluent in English and French) and our Saskatoon team (with bilingual capability in Russian and Armenian) assist newcomers with ISC business registration, City of Saskatoon licensing, CRA/SETS tax accounts, and QBO/Xero bookkeeping."
+    },
+    {
+        "q": "What is included in the free 30-minute intro consultation for newcomers?",
+        "a": "During your free 30-minute consultation, we review your business model, compare sole proprietorship vs. incorporation in Saskatchewan, outline exact ISC and City of Saskatoon fees, and map out your CRA GST and Saskatchewan PST requirements."
+    },
+    {
+        "q": "Is Vici SaskStartupSolutions a CPA firm or law firm?",
+        "a": "No. Vici SaskStartupSolutions provides administrative business registration, ISC corporate filings, SETS/GST setup, and monthly bookkeeping. We are not a CPA firm or a law firm."
+    }
+],
+  "when-does-a-saskatchewan-business-need-a-gst-number-pst-guide": [
+    {
+        "q": "When does a Saskatchewan business need a GST number?",
+        "a": "A Saskatchewan business must register for a CRA GST number once its worldwide taxable revenues exceed $30,000 CAD over four consecutive calendar quarters or within a single calendar quarter. Businesses below $30,000 may also register voluntarily to claim GST Input Tax Credits."
+    },
+    {
+        "q": "Is there a $30,000 small-supplier exemption for Saskatchewan PST in SETS?",
+        "a": "No. Saskatchewan PST (6%) has zero small-supplier revenue exemption. If you sell taxable goods or taxable services in Saskatchewan, you must register for a Vendor's Licence in SETS and collect 6% PST from your first taxable sale."
+    },
+    {
+        "q": "Can I claim Input Tax Credits on 6% Saskatchewan PST?",
+        "a": "No. Input Tax Credits (ITCs) apply only to the 5% federal GST. The 6% Saskatchewan PST paid on business purchases is non-refundable and is included in the cost of your expense or asset."
+    }
+],
+  "saskatchewan-corporate-profile-report-isc-search-guide": [
+    {
+        "q": "What does a Saskatchewan Corporate Profile Report show?",
+        "a": "An ISC Corporate Profile Report shows the corporation's official entity number, legal name, active or struck-off status, registered office and mailing addresses, current directors and officers, and annual return filing history."
+    },
+    {
+        "q": "Why do Canadian banks ask for an ISC Corporate Profile Report?",
+        "a": "Under FINTRAC Know Your Client (KYC) rules, Canadian banks require a current Corporate Profile Report to confirm that the corporation is active in Good Standing and to verify who the authorized directors are."
+    },
+    {
+        "q": "How quickly must I update director or address changes on the ISC Corporate Registry?",
+        "a": "Under Saskatchewan's The Business Corporations Act, 2021, changes to your registered office (Form 2) or directors and officers (Form 3) must be filed with ISC within 15 days of the change."
+    }
 ]
 };
