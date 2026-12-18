@@ -1300,6 +1300,33 @@ STATIC_BLOG_POSTS.push({
     }
   ]
 });
+STATIC_BLOG_POSTS.push({
+  "id": "post-50",
+  "slug": "saskatchewan-non-profit-corporation-vs-charity-isc-cra-guide",
+  "title": "Saskatchewan Non-Profit Corporations (2022 Act): Membership vs. Charitable & ISC Filings",
+  "seo_title": "Saskatchewan Non-Profit Corporation Guide | Membership vs Charity | Vici",
+  "seo_description": "Registering a non-profit in Saskatchewan under The Non-profit Corporations Act, 2022: Membership vs. Charitable rules, 10% grant threshold, ISC annual returns & CRA.",
+  "featured_image": "https://images.pexels.com/photos/6646918/pexels-photo-6646918.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "featured_alt": "Saskatchewan non-profit organization directors reviewing ISC incorporation and compliance records.",
+  "author": "Patrick Vachon",
+  "published_at": "2026-12-18T14:00:00Z",
+  "updated_at": "2026-12-18T14:00:00Z",
+  "content": "In Saskatchewan, non-profit organizations are incorporated and regulated provincially through **Information Services Corporation (ISC)** under **The Non-profit Corporations Act, 2022**. Before filing your Articles of Incorporation, founders must classify the organization as either a **Membership Corporation** or a **Charitable Corporation**.\n\n**Quick Answer:** Under Saskatchewan's *The Non-profit Corporations Act, 2022*, a **Membership Corporation** operates primarily for the benefit of its members (funded by dues and member fees), whereas a **Charitable Corporation** operates for the public benefit, solicits donations from the general public, receives government grants exceeding **10% of total annual income**, or is a CRA registered charity. Every Saskatchewan non-profit must file an annual return with ISC by the end of the month following its incorporation anniversary month.\n\n| Dimension | Membership Corporation (SK) | Charitable Corporation (SK) |\n| :--- | :--- | :--- |\n| **Primary Purpose** | Benefit of members (clubs, associations, boards of trade) | Benefit of the general public |\n| **Public Donations & Grants** | Funded primarily by member dues; does not solicit public gifts | Solicits public donations or receives government grants >10% of income |\n| **CRA Registered Charity** | Typically tax-exempt NPO (not a registered charity) | Can apply to CRA for Registered Charity status (donation receipts) |\n| **ISC Annual Return** | Mandatory annually (anniversary month + 1) | Mandatory annually (anniversary month + 1) |\n| **Financial Review / Audit** | Greater bylaw flexibility based on member thresholds | Stricter public accountability & financial statement review rules |\n\n## Provincial Non-Profit Incorporation vs. CRA Charity Registration\n\nA frequent point of confusion in Saskatoon is assuming that incorporating a **Charitable Corporation** with ISC automatically grants federal charitable tax-receipting status:\n1. **Provincial Incorporation (ISC):** Creates the legal non-profit entity in Saskatchewan after a Name Reservation and Articles of Incorporation filing.\n2. **Federal Charity Status (CRA):** Issuing official tax-deductible donation receipts requires a separate application to the Canada Revenue Agency Charities Directorate.\n\n## Ongoing Bookkeeping & ISC Annual Return Compliance\n\nJust like business corporations, Saskatchewan non-profits lose Good Standing and risk administrative strike-off if they miss their annual [ISC corporate registry annual return](/isc-annual-returns-saskatoon). Clean monthly [small business bookkeeping in Saskatoon](/bookkeeping-saskatoon) tracks member dues, restricted grant funds, and payroll remittances accurately for annual member meetings.\n\n- Explore [incorporating an organization in Saskatoon](/incorporate-saskatoon) or [book a free 30-minute consultation](/booking) with Patrick Vachon (`1 (306) 960-0091`).\n\n*Professional Scope Note: Vici SaskStartupSolutions provides administrative ISC filings and bookkeeping support. We are not a law firm or CPA accounting firm and do not provide legal opinions or statutory financial audits.*\n",
+  "faqs": [
+    {
+      "q": "What is the difference between a membership and charitable non-profit in Saskatchewan?",
+      "a": "Under The Non-profit Corporations Act, 2022, a membership corporation operates for its members using member dues, while a charitable corporation serves the public, solicits public donations, receives government grants over 10% of annual income, or is a CRA registered charity."
+    },
+    {
+      "q": "Do Saskatchewan non-profit corporations have to file an ISC annual return?",
+      "a": "Yes. Every non-profit corporation registered with ISC in Saskatchewan must file an annual return by the end of the month following its incorporation anniversary month to stay in Good Standing."
+    },
+    {
+      "q": "Does incorporating a charitable non-profit in Saskatchewan let us issue tax receipts?",
+      "a": "No. Provincial incorporation through ISC creates the legal entity, while official charitable tax-receipting requires separate Registered Charity approval from the Canada Revenue Agency (CRA)."
+    }
+  ]
+});
 
 
 export const BLOG_POSTS_BY_SLUG = Object.fromEntries(STATIC_BLOG_POSTS.map(p => [p.slug, p]));

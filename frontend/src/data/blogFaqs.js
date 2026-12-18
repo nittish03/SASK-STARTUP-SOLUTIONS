@@ -809,5 +809,19 @@ export const BLOG_FAQS = {
         "q": "How much does it cost to incorporate a consulting business in Saskatchewan?",
         "a": "ISC government filing fees under SBCA 2021 are $255 for a numbered Saskatchewan corporation or $305 for a named corporation (including the $50 name reservation), plus optional administrative setup and minute book services."
     }
+],
+  "saskatchewan-non-profit-corporation-vs-charity-isc-cra-guide": [
+    {
+        "q": "What is the difference between a membership and charitable non-profit in Saskatchewan?",
+        "a": "Under The Non-profit Corporations Act, 2022, a membership corporation operates for its members using member dues, while a charitable corporation serves the public, solicits public donations, receives government grants over 10% of annual income, or is a CRA registered charity."
+    },
+    {
+        "q": "Do Saskatchewan non-profit corporations have to file an ISC annual return?",
+        "a": "Yes. Every non-profit corporation registered with ISC in Saskatchewan must file an annual return by the end of the month following its incorporation anniversary month to stay in Good Standing."
+    },
+    {
+        "q": "Does incorporating a charitable non-profit in Saskatchewan let us issue tax receipts?",
+        "a": "No. Provincial incorporation through ISC creates the legal entity, while official charitable tax-receipting requires separate Registered Charity approval from the Canada Revenue Agency (CRA)."
+    }
 ]
 };
