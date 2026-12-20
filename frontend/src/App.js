@@ -22,7 +22,6 @@ const Blog = lazy(() => import("@/pages/Blog"));
 const BlogPost = lazy(() => import("@/pages/BlogPost"));
 const Sitemap = lazy(() => import("@/pages/Sitemap"));
 const ServiceLandingPage = lazy(() => import("@/pages/ServiceLandingPage"));
-const DigitalGrowthPartner = lazy(() => import("@/pages/DigitalGrowthPartner"));
 const NotFound = lazy(() => import("@/pages/NotFound"));
 
 function BlogRedirect() {
@@ -149,7 +148,6 @@ function App() {
                 <Route path="/blog" element={<Navigate to="/blogs" replace />} />
                 <Route path="/blog/:slug" element={<BlogRedirect />} />
                 <Route path="/sitemap" element={<Sitemap />} />
-                <Route path="/digital-growth-partner" element={<DigitalGrowthPartner />} />
                 <Route path="/admin" element={<Admin />} />
                 <Route path="/portal" element={<Portal />} />
                 <Route path="*" element={<NotFound />} />
